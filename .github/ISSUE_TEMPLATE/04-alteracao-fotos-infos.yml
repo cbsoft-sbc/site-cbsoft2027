@@ -1,0 +1,39 @@
+name: Alteração de Fotos/Infos
+description: Solicite a atualização de fotos, nomes, cargos, afiliações ou outras informações do site.
+title: "[Fotos/Infos]: "
+body:
+  - type: dropdown
+    id: secao
+    attributes:
+      label: Seção do site
+      description: Para uma subseção ou outra página, indique o local no campo de alteração.
+      options:
+        - Sobre
+        - Organização
+        - Local do Evento
+        - Programação
+        - Código de Conduta
+        - Simpósios
+        - Workshops
+        - Outra (especifique abaixo)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: simposio
+    attributes:
+      label: Simpósio relacionado
+      description: Se a alteração for em uma trilha específica, informe o nome dela no campo de alteração.
+      options:
+        - SBES
+        - SBLP
+        - SBCARS
+        - SAST
+
+  - type: textarea
+    id: alteracao
+    attributes:
+      label: Informação atual e alteração solicitada
+      description: Indique a página e o item a atualizar. Informe o texto correto em português e inglês, quando aplicável. Para trocar uma foto, anexe a imagem ou cole o link e informe o crédito, se houver.
+    validations:
+      required: true

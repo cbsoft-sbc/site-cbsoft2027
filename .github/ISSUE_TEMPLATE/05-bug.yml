@@ -1,0 +1,33 @@
+name: Bug
+description: Relate algo que não está funcionando como esperado no site.
+title: "[Bug]: "
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página afetada
+      description: Cole o link ou informe o nome da página. Indique se ocorreu em português, inglês ou nos dois idiomas.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproducao
+    attributes:
+      label: Passos para reproduzir
+      description: Liste o que você fez até encontrar o problema.
+    validations:
+      required: true
+
+  - type: textarea
+    id: comportamento
+    attributes:
+      label: O que aconteceu e o que você esperava?
+      description: Descreva o resultado observado e o resultado esperado.
+    validations:
+      required: true
+
+  - type: textarea
+    id: ambiente
+    attributes:
+      label: Ambiente e evidências
+      description: Informe o navegador e o dispositivo. Se tiver, anexe uma captura de tela ou um vídeo.
