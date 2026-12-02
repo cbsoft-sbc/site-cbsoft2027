@@ -1,0 +1,25 @@
+name: Call For Paper (Alteração)
+description: Solicite uma atualização em uma chamada de trabalhos já publicada.
+title: "[CFP - Alteração]: "
+body:
+  - type: input
+    id: chamada
+    attributes:
+      label: Página da chamada
+      description: Cole o link da chamada e indique a trilha ou o workshop, se aplicável.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alteracao
+    attributes:
+      label: O que deve mudar?
+      description: Identifique a seção e informe o que está publicado e o que deve entrar no lugar. Se houver mudanças de prazo, informe data, horário e fuso quando aplicável. Inclua as versões em português e inglês afetadas.
+    validations:
+      required: true
+
+  - type: input
+    id: prazo-publicacao
+    attributes:
+      label: Prazo para atualizar o site
+      description: Informe a data e, se necessário, o horário e o fuso em que a alteração deve estar no ar.

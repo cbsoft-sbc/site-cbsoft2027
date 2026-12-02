@@ -1,0 +1,41 @@
+name: Call For Paper (Criação)
+description: Solicite a publicação de uma nova chamada de trabalhos no site.
+title: "[CFP - Criação]: "
+body:
+  - type: dropdown
+    id: evento
+    attributes:
+      label: Evento ou simpósio
+      options:
+        - SBES
+        - SBLP
+        - SBCARS
+        - SAST
+        - Workshops
+        - Outro (especifique abaixo)
+    validations:
+      required: true
+
+  - type: input
+    id: titulo-trilha
+    attributes:
+      label: Título da chamada e trilha
+      description: Informe o título oficial e, se houver, o nome da trilha ou do workshop.
+    validations:
+      required: true
+
+  - type: textarea
+    id: conteudo
+    attributes:
+      label: Texto da chamada
+      description: Cole o texto aprovado ou compartilhe o documento oficial. Inclua escopo, tópicos de interesse, regras de submissão, organização e contato, conforme aplicável. Envie as versões em português e inglês quando disponíveis.
+    validations:
+      required: true
+
+  - type: textarea
+    id: prazos-submissao
+    attributes:
+      label: Datas importantes e link de submissão
+      description: Informe os prazos de submissão, notificação e versão final, com horário e fuso quando aplicável. Inclua o link da plataforma de submissão e sinalize o que ainda está pendente.
+    validations:
+      required: true

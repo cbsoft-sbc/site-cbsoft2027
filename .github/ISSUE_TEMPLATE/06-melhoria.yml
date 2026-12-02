@@ -1,0 +1,27 @@
+name: Melhoria
+description: Sugira uma funcionalidade ou uma melhoria para o site.
+title: "[Melhoria]: "
+body:
+  - type: input
+    id: pagina
+    attributes:
+      label: Página ou área do site
+      description: Informe onde a melhoria se aplica e inclua o link, se houver.
+    validations:
+      required: true
+
+  - type: textarea
+    id: objetivo
+    attributes:
+      label: O que precisa melhorar?
+      description: Explique a necessidade e quem se beneficia da mudança.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposta
+    attributes:
+      label: Comportamento desejado
+      description: Descreva como a melhoria deveria funcionar. Inclua exemplos, referências ou imagens, se tiver.
+    validations:
+      required: true

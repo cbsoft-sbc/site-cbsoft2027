@@ -1,0 +1,37 @@
+name: Artigos Aceitos
+description: Solicite a publicação ou atualização da lista de artigos aceitos.
+title: "[Artigos Aceitos]: "
+body:
+  - type: dropdown
+    id: evento
+    attributes:
+      label: Evento ou simpósio
+      options:
+        - SBES
+        - SBLP
+        - SBCARS
+        - SAST
+        - Workshops
+        - Outro (especifique abaixo)
+    validations:
+      required: true
+
+  - type: input
+    id: trilha
+    attributes:
+      label: Trilha ou workshop
+      description: Informe o nome da trilha ou do workshop, quando aplicável. Se marcou “Outro”, especifique o evento aqui.
+
+  - type: textarea
+    id: lista
+    attributes:
+      label: Lista oficial de artigos aceitos
+      description: Cole a lista, anexe uma planilha ou indique onde a equipe pode acessar o material. Inclua o título de cada artigo e os nomes das pessoas autoras na ordem oficial. Para corrigir uma lista publicada, identifique os artigos afetados e a alteração.
+    validations:
+      required: true
+
+  - type: input
+    id: publicacao
+    attributes:
+      label: Data de publicação
+      description: Se a divulgação estiver agendada, informe a data, o horário e o fuso.
