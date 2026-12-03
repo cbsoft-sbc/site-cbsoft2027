@@ -44,7 +44,7 @@ export const SBES_TRACK_CHAIRS = {
     { name: 'Cleidson de Souza', affiliation: 'UFPA', photo: 'cleidson-de-souza.png' },
   ],
   ideas: [
-    { name: 'Edna', affiliation: 'UnB' },
+    { name: 'Edna Dias Canedo', affiliation: 'UFPE', photo: 'edna-dias-canedo.jpeg' },
     { name: 'Rodrigo Santos', affiliation: 'UNIRIO', photo: 'rodrigo-santos.png', photoFraming: 'top' },
   ],
   tools: [
