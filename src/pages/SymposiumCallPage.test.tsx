@@ -157,7 +157,7 @@ describe('SymposiumCallPage', () => {
     { id: 'sast', people: [['Patricia Machado', 'UFCG'], ['Adenilso Simão', 'ICMC/USP']] },
     { id: 'sbcars', people: [['Larissa Rocha', 'UEFS'], ['Matheus Paixão', 'UECE']] },
     { id: 'sbes', track: 'research', people: [['Thelma Colanzi', 'UEM'], ['Cleidson de Souza', 'UFPA']] },
-    { id: 'sbes', track: 'ideas', people: [['Edna', 'UnB'], ['Rodrigo Santos', 'UNIRIO']] },
+    { id: 'sbes', track: 'ideas', people: [['Edna Dias Canedo', 'UFPE'], ['Rodrigo Santos', 'UNIRIO']] },
     { id: 'sbes', track: 'tools', people: [['Simone Souza', 'ICMC/USP'], ['Davi Viana', 'UFMA']] },
     { id: 'sbes', track: 'education', people: [['Patricia Matsubara', 'UFMS'], ['Allyson Araújo', 'UFCA']] },
   ] satisfies { id: SymposiumId; track?: SbesTrackId; people: string[][] }[])(

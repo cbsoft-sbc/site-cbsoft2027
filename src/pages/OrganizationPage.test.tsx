@@ -47,7 +47,7 @@ describe('OrganizationPage', () => {
     expect(trackPortraits.map((person) => [person.querySelector('p')?.textContent, person.querySelector('img')?.getAttribute('src')])).toEqual([
       ['Thelma Colanzi', photoBase + 'thelma-colanzi.png'],
       ['Cleidson de Souza', photoBase + 'cleidson-de-souza.png'],
-      ['Edna', undefined],
+      ['Edna Dias Canedo', photoBase + 'edna-dias-canedo.jpeg'],
       ['Rodrigo Santos', photoBase + 'rodrigo-santos.png'],
       ['Simone Souza', photoBase + 'simone-souza.png'],
       ['Davi Viana', photoBase + 'davi-viana.png'],
@@ -55,8 +55,8 @@ describe('OrganizationPage', () => {
       ['Allyson Araújo', photoBase + 'allyson-araujo.png'],
     ]);
     const ideas = within(trackChairs).getByRole('region', { name: 'Trilha de Ideias Inovadoras e Resultados Emergentes' });
-    expect(within(ideas).getByText('UnB')).toBeTruthy();
-    expect(ideas.querySelector('.committee-portraits__placeholder')).toBeTruthy();
+    expect(within(ideas).getByText('UFPE')).toBeTruthy();
+    expect(ideas.querySelector('.committee-portraits__placeholder')).toBeNull();
     expect(screen.queryByRole('heading', { level: 2, name: 'Comitê Consultivo' })).toBeNull();
     expect(screen.queryByText('A definir')).toBeNull();
 
