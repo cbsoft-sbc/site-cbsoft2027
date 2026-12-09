@@ -53,6 +53,6 @@ export const SBES_TRACK_CHAIRS = {
   ],
   education: [
     { name: 'Patricia Matsubara', affiliation: 'UFMS', photo: 'patricia-matsubara.png' },
-    { name: 'Allyson Araújo', affiliation: 'UFCA', photo: 'allyson-araujo.png' },
+    { name: 'Allysson Allex Araújo', affiliation: 'UFCA', photo: 'allyson-araujo.png' },
   ],
 } satisfies Partial<Record<SbesTrackId, CommitteePerson[]>>;

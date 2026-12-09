@@ -159,7 +159,7 @@ describe('SymposiumCallPage', () => {
     { id: 'sbes', track: 'research', people: [['Thelma Colanzi', 'UEM'], ['Cleidson de Souza', 'UFPA']] },
     { id: 'sbes', track: 'ideas', people: [['Edna Dias Canedo', 'UFPE'], ['Rodrigo Santos', 'UNIRIO']] },
     { id: 'sbes', track: 'tools', people: [['Simone Souza', 'ICMC/USP'], ['Davi Viana', 'UFMA']] },
-    { id: 'sbes', track: 'education', people: [['Patricia Matsubara', 'UFMS'], ['Allyson Araújo', 'UFCA']] },
+    { id: 'sbes', track: 'education', people: [['Patricia Matsubara', 'UFMS'], ['Allysson Allex Araújo', 'UFCA']] },
   ] satisfies { id: SymposiumId; track?: SbesTrackId; people: string[][] }[])(
     'shows the confirmed chairs in the $id $track call',
     ({ id, track, people }) => {
