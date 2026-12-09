@@ -50,7 +50,7 @@ O currículo público identifica a origem de cada retrato. A autoria da fotograf
 | `simone-souza.png` | [Currículo Lattes de Simone Souza](https://busca-cv-lattes.cnpq.br/curriculo/7137178343756327) |
 | `davi-viana.png` | [Currículo Lattes de Davi Viana](https://busca-cv-lattes.cnpq.br/curriculo/9297257833779277) |
 | `patricia-matsubara.png` | [Currículo Lattes de Patricia Matsubara](https://busca-cv-lattes.cnpq.br/curriculo/2993037192249301) |
-| `allyson-araujo.png` | [Currículo Lattes de Allyson Araújo](https://busca-cv-lattes.cnpq.br/curriculo/1768955171390815) |
+| `allyson-araujo.png` | [Currículo Lattes de Allysson Allex Araújo](https://busca-cv-lattes.cnpq.br/curriculo/1768955171390815) |
 
 ## Marcas e demais recursos gráficos
 

@@ -52,7 +52,7 @@ describe('OrganizationPage', () => {
       ['Simone Souza', photoBase + 'simone-souza.png'],
       ['Davi Viana', photoBase + 'davi-viana.png'],
       ['Patricia Matsubara', photoBase + 'patricia-matsubara.png'],
-      ['Allyson Araújo', photoBase + 'allyson-araujo.png'],
+      ['Allysson Allex Araújo', photoBase + 'allyson-araujo.png'],
     ]);
     const ideas = within(trackChairs).getByRole('region', { name: 'Trilha de Ideias Inovadoras e Resultados Emergentes' });
     expect(within(ideas).getByText('UFPE')).toBeTruthy();
