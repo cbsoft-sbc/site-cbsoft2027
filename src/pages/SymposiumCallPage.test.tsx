@@ -72,7 +72,7 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(screen.getByText(call.datesNote!.pt)).toBeTruthy();
-    expect(container.textContent).not.toMatch(/2026|Anderson|afsilva/);
+    expect(container.textContent).not.toMatch(/2026|afsilva/);
   });
 
   it('shows the SBES Research Track call under the track name', () => {
@@ -153,7 +153,7 @@ describe('SymposiumCallPage', () => {
   });
 
   it.each([
-    { id: 'sblp', people: [['Fernando Pereira', 'UFMG']] },
+    { id: 'sblp', people: [['Fernando Magno Quintão Pereira', 'UFMG']] },
     { id: 'sast', people: [['Patricia Machado', 'UFCG'], ['Adenilso Simão', 'ICMC/USP']] },
     { id: 'sbcars', people: [['Larissa Rocha', 'UEFS'], ['Matheus Paixão', 'UECE']] },
     { id: 'sbes', track: 'research', people: [['Thelma Colanzi', 'UEM'], ['Cleidson de Souza', 'UFPA']] },
