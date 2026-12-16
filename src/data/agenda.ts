@@ -109,10 +109,9 @@ export const AGENDA: Record<SymposiumId, AgendaEvent[]> = {
     event('sbes', 'SBES', 'camera'),
   ],
   sblp: [
-    event('sblp', 'SBLP', 'abstract'),
-    event('sblp', 'SBLP', 'full'),
-    event('sblp', 'SBLP', 'notification'),
-    event('sblp', 'SBLP', 'camera'),
+    event('sblp', 'SBLP', 'full', '2027-05-19'),
+    event('sblp', 'SBLP', 'notification', '2027-07-07'),
+    event('sblp', 'SBLP', 'camera', '2027-08-02'),
   ],
   sbcars: [
     event('sbcars', 'SBCARS', 'abstract'),

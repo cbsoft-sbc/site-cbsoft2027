@@ -27,7 +27,7 @@ export const WEBSITE_TEAM: readonly CommitteePerson[] = [
 
 export const PROGRAM_CHAIRS: Record<SymposiumId, ConfirmedPerson[]> = {
   sbes: [],
-  sblp: [{ name: 'Fernando Pereira', affiliation: 'UFMG' }],
+  sblp: [{ name: 'Fernando Magno Quintão Pereira', affiliation: 'UFMG' }],
   sbcars: [
     { name: 'Larissa Rocha', affiliation: 'UEFS' },
     { name: 'Matheus Paixão', affiliation: 'UECE' },

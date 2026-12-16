@@ -535,15 +535,14 @@ const SBCARS_CALL: SymposiumCall = {
 };
 
 /**
- * SBLP 2027. Text adapted from the SBLP 2026 call (30th edition): edition
- * and year updated; dates, the chairs, the program committee and the contact
- * e-mail are pending.
+ * SBLP 2027 (31st edition). Text from the SBLP 2027 call; the JEMS link and
+ * the contact e-mail are pending.
  */
 const SBLP_CALL: SymposiumCall = {
   intro: [
     {
-      pt: 'O SBLP 2027 é a 31ª edição do Simpósio Brasileiro de Linguagens de Programação. Organizado pela Sociedade Brasileira de Computação (SBC), o SBLP é um fórum consolidado para pesquisadores, estudantes e profissionais interessados em todos os aspectos de linguagens de programação, abrangendo desde fundamentos teóricos até aplicações práticas. O simpósio reúne as comunidades de linguagens de programação para apresentar e discutir avanços em projeto de linguagens, semântica, análise, técnicas de implementação e ferramentas que apoiam o desenvolvimento de sistemas de software confiáveis, seguros e eficientes, fomentando a colaboração, a troca de ideias e a disseminação de resultados de pesquisa de alta qualidade.',
-      en: 'SBLP 2027 is the 31st edition of the Brazilian Symposium on Programming Languages. Organized by the Brazilian Computer Society (SBC), SBLP is an established forum for researchers, students and practitioners interested in every aspect of programming languages, from theoretical foundations to practical applications. The symposium brings together the programming languages communities to present and discuss advances in language design, semantics, analysis, implementation techniques and tools that support the development of reliable, secure and efficient software systems, fostering collaboration, the exchange of ideas and the dissemination of high-quality research.',
+      pt: 'O SBLP 2027 é a 31ª edição do Simpósio Brasileiro de Linguagens de Programação. Organizado pela Sociedade Brasileira de Computação (SBC), o SBLP reúne pesquisadores, estudantes e profissionais interessados em linguagens de programação, promovendo a apresentação e a discussão de avanços em projeto de linguagens, fundamentos teóricos, análise, técnicas de implementação e ferramentas para o desenvolvimento de sistemas de software confiáveis, seguros e eficientes. O simpósio busca fomentar a colaboração, a troca de ideias e a disseminação de resultados de pesquisa de alta qualidade.',
+      en: 'SBLP 2027 is the 31st edition of the Brazilian Symposium on Programming Languages. Organized by the Brazilian Computer Society (SBC), SBLP brings together researchers, students and practitioners interested in programming languages, promoting the presentation and discussion of advances in language design, theoretical foundations, analysis, implementation techniques and tools for the development of reliable, secure and efficient software systems. The symposium seeks to foster collaboration, the exchange of ideas and the dissemination of high-quality research results.',
     },
   ],
   sections: [
@@ -551,18 +550,25 @@ const SBLP_CALL: SymposiumCall = {
       title: { pt: 'Tópicos', en: 'Topics' },
       blocks: [
         {
+          kind: 'p',
+          text: {
+            pt: 'O SBLP recebe trabalhos relacionados a todos os aspectos de linguagens de programação, incluindo, mas não se limitando a:',
+            en: 'SBLP welcomes papers on all aspects of programming languages, including, but not limited to:',
+          },
+        },
+        {
           kind: 'list',
           items: [
-            { pt: 'Paradigmas e Estilos de Programação', en: 'Programming Paradigms and Styles' },
-            { pt: 'Linguagens de Script e Linguagens de Domínio Específico', en: 'Scripting Languages and Domain-Specific Languages' },
-            { pt: 'Programação Concorrente, Paralela, Distribuída e Quântica', en: 'Concurrent, Parallel, Distributed and Quantum Programming' },
-            { pt: 'Geração e Transformação de Programas', en: 'Program Generation and Transformation' },
-            { pt: 'Semântica Formal e Fundamentos Teóricos', en: 'Formal Semantics and Theoretical Foundations' },
-            { pt: 'Análise e Verificação de Programas', en: 'Program Analysis and Verification' },
-            { pt: 'Projeto, Implementação e Ambientes de Linguagens', en: 'Language Design, Implementation and Environments' },
-            { pt: 'Linguagens para Blockchain e Contratos Inteligentes', en: 'Languages for Blockchain and Smart Contracts' },
-            { pt: 'Segurança Baseada em Linguagens e Mecanismos Criptográficos', en: 'Language-Based Security and Cryptographic Mechanisms' },
-            { pt: 'Tópicos Adicionais em Linguagens de Programação', en: 'Additional Topics in Programming Languages' },
+            { pt: 'Paradigmas, modelos e estilos de programação', en: 'Programming paradigms, models and styles' },
+            { pt: 'Linguagens de script e linguagens de domínio específico', en: 'Scripting languages and domain-specific languages' },
+            { pt: 'Programação concorrente, paralela, distribuída e quântica', en: 'Concurrent, parallel, distributed and quantum programming' },
+            { pt: 'Compiladores, geração e transformação de programas', en: 'Compilers, program generation and transformation' },
+            { pt: 'Semântica formal, sistemas de tipos e fundamentos teóricos', en: 'Formal semantics, type systems and theoretical foundations' },
+            { pt: 'Análise, verificação e otimização de programas', en: 'Program analysis, verification and optimization' },
+            { pt: 'Projeto, implementação e ferramentas para linguagens de programação', en: 'Design, implementation and tools for programming languages' },
+            { pt: 'Linguagens para segurança, blockchain e contratos inteligentes', en: 'Languages for security, blockchain and smart contracts' },
+            { pt: 'Linguagens e técnicas de programação para diferentes domínios de aplicação', en: 'Programming languages and techniques for different application domains' },
+            { pt: 'Tópicos adicionais em linguagens de programação', en: 'Additional topics in programming languages' },
           ],
         },
       ],
@@ -573,24 +579,35 @@ const SBLP_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'O SBLP 2027 recebe submissões em duas trilhas complementares, que contemplam diferentes estágios da carreira de pesquisa, mantendo os mesmos padrões científicos.',
-            en: 'SBLP 2027 welcomes submissions in two complementary tracks, covering different stages of a research career while keeping the same scientific standards.',
+            pt: 'O SBLP 2027 recebe submissões em duas trilhas complementares, destinadas a diferentes públicos da comunidade de linguagens de programação:',
+            en: 'SBLP 2027 welcomes submissions in two complementary tracks, aimed at different audiences within the programming languages community:',
           },
+        },
+        {
+          kind: 'list',
+          items: [
+            {
+              pt: '**Trilha Principal:** Destinada a estudantes de pós-graduação, pesquisadores e profissionais. Esta trilha acolhe contribuições originais de pesquisa, incluindo novos resultados teóricos, projetos inovadores de linguagens, estudos empíricos, relatos de experiência e estudos de caso que demonstrem o impacto de tecnologias de linguagens de programação na prática.',
+              en: '**Main Track:** Intended for graduate students, researchers and practitioners. This track welcomes original research contributions, including new theoretical results, innovative language designs, empirical studies, experience reports and case studies that demonstrate the impact of programming language technologies in practice.',
+            },
+            {
+              pt: '**Trilha de Graduação:** Destinada a estudantes de graduação que estão iniciando sua carreira de pesquisa. O primeiro autor de cada submissão deve estar matriculado em um curso de graduação no momento da submissão. Esta trilha acolhe trabalhos desenvolvidos em atividades de iniciação científica, trabalhos de conclusão de curso e iniciativas acadêmicas similares. Os trabalhos podem apresentar tanto resultados preliminares quanto pesquisas consolidadas.',
+              en: '**Undergraduate Track:** Intended for undergraduate students who are starting their research careers. The first author of each submission must be enrolled in an undergraduate program at the time of submission. This track welcomes work developed in undergraduate research activities, final-year projects and similar academic initiatives. Papers may present either preliminary results or consolidated research.',
+            },
+          ],
         },
         {
           kind: 'p',
           text: {
-            pt: '**Trilha Principal.** Destinada a submissões de estudantes de pós-graduação, pesquisadores e profissionais. Esta trilha acolhe contribuições originais de pesquisa, incluindo novos resultados teóricos, projetos inovadores de linguagens, estudos empíricos, relatos de experiência e estudos de caso que demonstrem o impacto de tecnologias de linguagens de programação na prática.',
-            en: '**Main Track.** For submissions from graduate students, researchers and practitioners. This track welcomes original research contributions, including new theoretical results, innovative language designs, empirical studies, experience reports and case studies showing the impact of programming language technologies in practice.',
+            pt: 'Os revisores serão informados sobre a trilha de cada submissão e orientados a considerar esse contexto durante a avaliação. Cada revisor, entretanto, terá autonomia para emitir seu parecer de forma independente.',
+            en: 'Reviewers will be informed of the track of each submission and advised to take this context into account during the evaluation. Each reviewer, however, will be free to issue their assessment independently.',
           },
         },
-        {
-          kind: 'p',
-          text: {
-            pt: '**Trilha de Graduação.** Destinada a estudantes de graduação que estão iniciando sua carreira de pesquisa. Esta trilha foca em estudos desenvolvidos em atividades de iniciação científica, como projetos conduzidos em grupos de pesquisa, trabalhos de conclusão de curso ou iniciativas acadêmicas similares. As submissões são avaliadas com atenção especial ao potencial das ideias e à clareza da apresentação, levando em conta o nível de experiência dos autores.',
-            en: '**Undergraduate Track.** For undergraduate students starting their research career. This track focuses on studies carried out in undergraduate research activities, such as projects in research groups, final-year projects or similar academic initiatives. Submissions are evaluated with special attention to the potential of the ideas and the clarity of the presentation, taking the authors\' level of experience into account.',
-          },
-        },
+      ],
+    },
+    {
+      title: { pt: 'Formatos de Submissão', en: 'Submission Formats' },
+      blocks: [
         {
           kind: 'p',
           text: {
@@ -602,20 +619,27 @@ const SBLP_CALL: SymposiumCall = {
           kind: 'list',
           items: [
             {
-              pt: '**Artigos completos:** até 8 páginas (excluindo referências). Artigos completos devem apresentar pesquisas maduras e concluídas, incluindo uma formulação clara do problema, metodologia sólida, avaliação experimental ou teórica abrangente e conclusões bem fundamentadas.',
-              en: '**Full papers:** up to 8 pages (excluding references). Full papers must present mature, completed research, including a clear problem statement, sound methodology, comprehensive experimental or theoretical evaluation and well-founded conclusions.',
+              pt: '**Artigos completos:** até 8 páginas, excluindo referências. Devem apresentar uma formulação clara do problema tratado, metodologia sólida, avaliação experimental ou teórica adequada e conclusões bem fundamentadas.',
+              en: '**Full papers:** up to 8 pages, excluding references. They must present a clear statement of the problem addressed, a sound methodology, an adequate experimental or theoretical evaluation and well-founded conclusions.',
             },
             {
-              pt: '**Artigos curtos:** até 4 páginas (excluindo referências). Artigos curtos podem relatar ideias em estágio inicial, resultados preliminares, resultados negativos ou inconclusivos com lições relevantes, ou resultados parciais de projetos em andamento, dissertações ou teses.',
-              en: '**Short papers:** up to 4 pages (excluding references). Short papers may report early-stage ideas, preliminary results, negative or inconclusive results with relevant lessons, or partial results of ongoing projects, master\'s dissertations or PhD theses.',
+              pt: '**Artigos curtos:** até 4 páginas, excluindo referências. São destinados a contribuições de escopo mais delimitado, podendo apresentar resultados preliminares, resultados negativos ou inconclusivos com lições relevantes, resultados parciais de projetos em andamento ou contribuições técnicas específicas e consolidadas.',
+              en: '**Short papers:** up to 4 pages, excluding references. They are intended for contributions of a narrower scope and may present preliminary results, negative or inconclusive results with relevant lessons, partial results of ongoing projects, or specific and consolidated technical contributions.',
             },
           ],
         },
         {
           kind: 'p',
           text: {
-            pt: 'Autores de ambas as trilhas, Principal e de Graduação, podem escolher o formato mais adequado (completo ou curto) de acordo com a maturidade e o escopo de seu trabalho. Todas as submissões devem estar em formato PDF, de acordo com o modelo da conferência, e ser submetidas via JEMS (link a ser divulgado).',
-            en: 'Authors in both the Main and the Undergraduate tracks may choose the most suitable format (full or short) according to the maturity and scope of their work. All submissions must be in PDF, follow the conference template, and be submitted through JEMS (link to be announced).',
+            pt: 'Autores de ambas as trilhas podem escolher o formato mais adequado (completo ou curto) de acordo com o escopo de seu trabalho e a abrangência de suas contribuições.',
+            en: 'Authors in both tracks may choose the most suitable format (full or short) according to the scope of their work and the breadth of their contributions.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Todas as submissões devem estar em formato **PDF**, de acordo com o modelo da conferência, e ser realizadas por meio do **JEMS** (Sistema de Gestão de Submissões da SBC; link a ser divulgado).',
+            en: 'All submissions must be in **PDF** format, follow the conference template, and be made through **JEMS** (the SBC submission management system; link to be announced).',
           },
         },
       ],
@@ -624,32 +648,33 @@ const SBLP_CALL: SymposiumCall = {
       title: { pt: 'Processo de Revisão e Política de Submissão', en: 'Review Process and Submission Policy' },
       blocks: [
         {
-          kind: 'p',
-          text: {
-            pt: 'Os artigos podem ser escritos em português ou em inglês, sendo especialmente encorajadas as submissões em inglês.',
-            en: 'Papers may be written in Portuguese or English; submissions in English are especially encouraged.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'O SBLP 2027 adotará um processo leve de revisão por pares duplo-cega. Isso significa que os revisores não conhecerão a identidade dos autores, e os autores não serão informados sobre a identidade dos revisores individualmente. O objetivo é reduzir vieses relacionados à afiliação, senioridade ou reputação prévia dos autores e focar a avaliação na qualidade e originalidade do trabalho em si.',
-            en: 'SBLP 2027 will adopt a lightweight double-blind peer review process. This means reviewers will not know the authors\' identities, and authors will not be told the identity of individual reviewers. The goal is to reduce bias related to the authors\' affiliation, seniority or prior reputation and to focus the evaluation on the quality and originality of the work itself.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Os manuscritos devem, portanto, ser submetidos de forma anônima: nomes dos autores, afiliações, agradecimentos e qualquer outra informação que permita a identificação pessoal devem ser removidos do PDF. Referências a trabalhos anteriores dos próprios autores devem ser escritas em terceira pessoa, como se fossem de autores distintos, e não devem revelar a identidade dos autores. Em caso de dúvida sobre como anonimizar materiais específicos (tais como artefatos suplementares ou repositórios on-line), os autores devem priorizar a preservação do anonimato e podem fornecer links anonimizados ou indicar claramente que o material adicional será disponibilizado após a aceitação.',
-            en: 'Manuscripts must therefore be submitted anonymously: authors\' names, affiliations, acknowledgements and any other personally identifying information must be removed from the PDF. References to the authors\' own previous work must be written in the third person, as if by different authors, and must not reveal the authors\' identities. When unsure how to anonymize specific material (such as supplementary artefacts or online repositories), authors should prioritize preserving anonymity and may provide anonymized links or clearly state that the additional material will be made available after acceptance.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Os artigos devem ser originais e não podem estar simultaneamente submetidos a outro periódico ou conferência. Submissões que representem extensões substanciais de trabalhos já publicados devem indicar e justificar claramente as diferenças. Pelo menos um autor de cada artigo aceito deve se inscrever no simpósio e apresentar o trabalho. O não comparecimento à apresentação resultará na remoção do artigo dos anais.',
-            en: 'Papers must be original and must not be under simultaneous submission to another journal or conference. Submissions that substantially extend previously published work must clearly state and justify the differences. At least one author of each accepted paper must register for the symposium and present the paper. Failure to present will result in the paper being removed from the proceedings.',
-          },
+          kind: 'list',
+          items: [
+            {
+              pt: 'Os artigos podem ser escritos em **português** ou em **inglês**, sendo especialmente encorajadas as submissões em inglês.',
+              en: 'Papers may be written in **Portuguese** or **English**; submissions in English are especially encouraged.',
+            },
+            {
+              pt: 'O SBLP 2027 adotará um processo de **revisão por pares duplo-cega (double-blind peer review)**. Durante o processo de avaliação, os revisores não terão acesso à identidade dos autores, e os autores não serão informados sobre a identidade dos revisores.',
+              en: 'SBLP 2027 will adopt a **double-blind peer review** process. During the evaluation, reviewers will not have access to the authors\' identities, and authors will not be informed of the reviewers\' identities.',
+            },
+            {
+              pt: 'Os manuscritos devem, portanto, ser submetidos de forma anônima: nomes dos autores, afiliações, agradecimentos e qualquer outra informação que permita a identificação pessoal devem ser removidos do PDF. Referências a trabalhos anteriores dos próprios autores devem ser escritas em terceira pessoa, sem revelar sua identidade. Materiais suplementares e repositórios on-line também devem preservar o anonimato durante o processo de revisão.',
+              en: 'Manuscripts must therefore be submitted anonymously: authors\' names, affiliations, acknowledgements and any other personally identifying information must be removed from the PDF. References to the authors\' own previous work must be written in the third person, without revealing their identities. Supplementary material and online repositories must also preserve anonymity during the review process.',
+            },
+            {
+              pt: 'O SBLP aceita submissões de trabalhos previamente divulgados como relatórios técnicos ou disponibilizados em repositórios públicos, como o arXiv, bem como de trabalhos publicados em workshops, desde que não tenha ocorrido cessão de direitos autorais que impeça sua publicação nos anais do simpósio. Essas modalidades de divulgação prévia não comprometem a revisão duplo-cega.',
+              en: 'SBLP accepts submissions of work previously released as technical reports or made available in public repositories such as arXiv, as well as work published in workshops, provided that no transfer of copyright prevents its publication in the symposium proceedings. These forms of prior dissemination do not compromise the double-blind review.',
+            },
+            {
+              pt: 'Os artigos submetidos devem ser originais e não podem estar simultaneamente submetidos a outro evento ou periódico revisado por pares. Submissões que representam extensões substanciais de trabalhos já publicados devem indicar e justificar claramente as diferenças em relação às versões anteriores.',
+              en: 'Submitted papers must be original and must not be under simultaneous submission to another peer-reviewed venue or journal. Submissions that substantially extend previously published work must clearly state and justify the differences from the earlier versions.',
+            },
+            {
+              pt: 'Pelo menos um autor de cada artigo aceito deve se inscrever no simpósio e apresentar o trabalho. O não comparecimento à apresentação resultará na remoção do artigo dos anais do congresso.',
+              en: 'At least one author of each accepted paper must register for the symposium and present the paper. Failure to present will result in the paper being removed from the conference proceedings.',
+            },
+          ],
         },
       ],
     },
@@ -660,39 +685,36 @@ const SBLP_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'Ao submeter um artigo para o SBLP 2027, os autores confirmam a sua adesão à política de uso de IA generativa, que está em conformidade com as diretrizes estabelecidas por IEEE, ACM e Springer.',
-            en: 'By submitting a paper to SBLP 2027, authors confirm their adherence to the generative AI use policy, which follows the guidelines set by IEEE, ACM and Springer.',
+            pt: 'Sistemas de inteligência artificial generativa podem ser utilizados exclusivamente como ferramentas de revisão, sendo permitidos apenas os seguintes usos:',
+            en: 'Generative artificial intelligence systems may be used exclusively as revision tools, and only the following uses are permitted:',
           },
         },
-        { kind: 'p', text: { pt: '**Usos Proibidos:**', en: '**Prohibited Uses:**' } },
-        {
-          kind: 'list',
-          items: [
-            { pt: 'Atribuir autoria a ferramentas de IA generativa (ex: ChatGPT).', en: 'Attributing authorship to generative AI tools (e.g. ChatGPT).' },
-            { pt: 'Submeter artigos ou seções que foram inteiramente gerados por ferramentas de IA.', en: 'Submitting papers or sections entirely generated by AI tools.' },
-          ],
-        },
-        { kind: 'p', text: { pt: '**Usos Permitidos (Requerendo Reconhecimento Explícito):**', en: '**Permitted Uses (Requiring Explicit Acknowledgement):**' } },
         {
           kind: 'list',
           items: [
             {
-              pt: 'Utilizar ferramentas de IA generativa para criar partes do conteúdo. Tal uso deve ser claramente divulgado na seção de agradecimentos, especificando o conteúdo gerado e a ferramenta empregada. Os autores são responsáveis por garantir a conformidade com os termos de uso da ferramenta.',
-              en: 'Using generative AI tools to create parts of the content. Such use must be clearly disclosed in the acknowledgements, specifying the generated content and the tool used. Authors are responsible for complying with the tool\'s terms of use.',
+              pt: 'Aprimoramento de textos existentes, incluindo correções gramaticais, ortográficas e estilísticas;',
+              en: 'Improving existing text, including grammar, spelling and style corrections;',
             },
             {
-              pt: 'Exemplo de Divulgação: "ChatGPT foi utilizado para gerar o parágrafo introdutório da Seção 3 e a Tabela 3.2."',
-              en: 'Example disclosure: "ChatGPT was used to generate the introductory paragraph of Section 3 and Table 3.2."',
+              pt: 'Melhoria da qualidade de figuras, incluindo ajustes de contraste e clareza.',
+              en: 'Improving the quality of figures, including contrast and clarity adjustments.',
             },
           ],
         },
-        { kind: 'p', text: { pt: '**Usos Permitidos (Sem Necessidade de Reconhecimento Explícito):**', en: '**Permitted Uses (No Explicit Acknowledgement Needed):**' } },
         {
-          kind: 'list',
-          items: [
-            { pt: 'Melhorar a qualidade de imagens (ex: contraste, clareza) usando IA ou tecnologias assistidas por IA.', en: 'Improving image quality (e.g. contrast, clarity) with AI or AI-assisted technologies.' },
-            { pt: 'Empregar ferramentas de IA generativa para refinar e aprimorar a qualidade de textos existentes, de forma similar a corretores gramaticais e de estilo (ex: Grammarly) para ortografia, gramática, pontuação e clareza geral.', en: 'Using generative AI tools to refine and improve existing text, like grammar and style checkers (e.g. Grammarly), for spelling, grammar, punctuation and overall clarity.' },
-          ],
+          kind: 'p',
+          text: {
+            pt: '**É proibido utilizar sistemas de IA generativa para criar textos ou partes do conteúdo do artigo a partir do zero.**',
+            en: '**Using generative AI systems to create text or parts of the paper\'s content from scratch is prohibited.**',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Caso haja suspeita de utilização de IA generativa para criação de conteúdo, o artigo será encaminhado ao Comitê Especial de Linguagens de Programação para análise. O Comitê poderá determinar a retirada da submissão da lista de artigos submetidos ao SBLP 2027.',
+            en: 'If generative AI is suspected of having been used to create content, the paper will be referred to the Special Committee on Programming Languages for analysis. The Committee may decide to withdraw the submission from the list of papers submitted to SBLP 2027.',
+          },
         },
       ],
     },
@@ -700,25 +722,17 @@ const SBLP_CALL: SymposiumCall = {
       title: { pt: 'Critérios de Rejeição', en: 'Rejection Criteria' },
       blocks: [
         {
-          kind: 'p',
-          text: {
-            pt: 'Submissões que não se enquadrarem no escopo do SBLP 2027, ou que não atenderem aos requisitos de formatação e anonimização especificados, serão imediatamente rejeitadas sem revisão por pares.',
-            en: 'Submissions outside the scope of SBLP 2027, or that do not meet the specified formatting and anonymization requirements, will be rejected immediately without peer review.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Qualquer artigo identificado como já publicado ou submetido concomitantemente a outro evento ou periódico revisado por pares será rejeitado em qualquer etapa do processo de revisão. Autores envolvidos em tais casos poderão enfrentar sanções, incluindo a proibição de submeter a futuras edições do SBLP, e os organizadores do outro evento serão notificados.',
-            en: 'Any paper found to be already published or under simultaneous submission to another peer-reviewed conference or journal will be rejected at any stage of the review process. Authors involved in such cases may face sanctions, including a ban from submitting to future editions of SBLP, and the organizers of the other venue will be notified.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Caso surjam evidências de que ferramentas de IA generativa foram utilizadas na submissão de forma inconsistente com as diretrizes estabelecidas nesta chamada de trabalhos, a submissão será rejeitada sem revisão. Autores encontrados em violação também poderão ser impedidos de submeter a edições subsequentes do SBLP.',
-            en: 'If there is evidence that generative AI tools were used in the submission in a way inconsistent with the guidelines in this call for papers, the submission will be rejected without review. Authors found in violation may also be barred from submitting to subsequent editions of SBLP.',
-          },
+          kind: 'list',
+          items: [
+            {
+              pt: 'Submissões que não se enquadrarem no escopo do SBLP 2027 ou que não atenderem aos requisitos de formatação e anonimização especificados nesta chamada poderão ser rejeitadas sem revisão por pares.',
+              en: 'Submissions that fall outside the scope of SBLP 2027 or that do not meet the formatting and anonymization requirements specified in this call may be rejected without peer review.',
+            },
+            {
+              pt: 'Artigos identificados como já submetidos simultaneamente a outro evento ou periódico revisado por pares serão retirados da lista de submissões. Nesses casos, os organizadores do outro evento ou periódico serão notificados.',
+              en: 'Papers found to be under simultaneous submission to another peer-reviewed venue or journal will be withdrawn from the list of submissions. In such cases, the organizers of the other venue or journal will be notified.',
+            },
+          ],
         },
       ],
     },
@@ -726,25 +740,21 @@ const SBLP_CALL: SymposiumCall = {
       title: { pt: 'Publicação, Indexação e Prêmios', en: 'Publication, Indexing and Awards' },
       blocks: [
         {
-          kind: 'p',
-          text: {
-            pt: 'Todos os artigos aceitos serão publicados nos anais do evento, indexados pela SBC-OpenLib (SOL), garantindo ampla visibilidade e acesso de longo prazo às contribuições apresentadas no SBLP 2027.',
-            en: 'All accepted papers will be published in the event proceedings, indexed by SBC-OpenLib (SOL), ensuring wide visibility and long-term access to the contributions presented at SBLP 2027.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Uma seleção dos melhores artigos de edições recentes do SBLP tem sido convidada a ser estendida e considerada para publicação em um número especial do Journal of Computer Languages (COLA), publicado pela Elsevier. Para o SBLP 2027, os organizadores pretendem contatar o COLA para um número especial semelhante, convidando autores dos artigos mais bem avaliados e promissores a submeter versões estendidas de seus trabalhos para nova rodada de revisão por pares. Tais extensões tipicamente exigem uma adição significativa de novo material, avaliação mais aprofundada e uma discussão mais ampla dos resultados.',
-            en: 'A selection of the best papers from recent SBLP editions has been invited to be extended and considered for publication in a special issue of the Journal of Computer Languages (COLA), published by Elsevier. For SBLP 2027, the organizers intend to approach COLA for a similar special issue, inviting the authors of the best-rated and most promising papers to submit extended versions of their work for a new round of peer review. Such extensions typically require a significant amount of new material, a deeper evaluation and a broader discussion of the results.',
-          },
-        },
-        {
-          kind: 'p',
-          text: {
-            pt: 'Para reconhecer contribuições de destaque, serão concedidos três prêmios de melhor artigo: dois entre as submissões de artigos completos da Trilha Principal e um entre as submissões de artigos completos da Trilha de Graduação. A seleção levará em conta a qualidade científica, a originalidade, a clareza da apresentação e o impacto potencial na comunidade de linguagens de programação. Os artigos premiados serão destacados durante o simpósio e na divulgação do evento, e seus autores receberão um certificado formal.',
-            en: 'To recognize outstanding contributions, three best paper awards will be given: two among the Main Track full papers and one among the Undergraduate Track full papers. The selection will consider scientific quality, originality, clarity of presentation and potential impact on the programming languages community. Award-winning papers will be highlighted during the symposium and in the event\'s communications, and their authors will receive a formal certificate.',
-          },
+          kind: 'list',
+          items: [
+            {
+              pt: 'Todos os artigos aceitos serão publicados nos anais do evento, indexados na biblioteca **SBC-OpenLib (SOL)**.',
+              en: 'All accepted papers will be published in the event proceedings, indexed in the **SBC-OpenLib (SOL)** digital library.',
+            },
+            {
+              pt: 'Autores de artigos completos publicados na Trilha Principal do SBLP 2027 serão convidados a submeter uma versão estendida de seus trabalhos para o periódico **Journal of Computer Languages (COLA)**, publicado pela Elsevier. Essas extensões deverão apresentar uma adição significativa de novo material, avaliação mais aprofundada e discussão mais ampla dos resultados. Os artigos submetidos passarão por uma nova rodada de avaliação por pares, independente da avaliação realizada no simpósio.',
+              en: 'Authors of full papers published in the SBLP 2027 Main Track will be invited to submit an extended version of their work to the **Journal of Computer Languages (COLA)**, published by Elsevier. These extensions must include a significant amount of new material, a deeper evaluation and a broader discussion of the results. The submitted papers will undergo a new round of peer review, independent of the evaluation carried out at the symposium.',
+            },
+            {
+              pt: 'Para reconhecer contribuições de destaque, serão concedidos **três prêmios de melhor artigo**: dois entre as submissões de artigos completos da Trilha Principal e um entre as submissões de artigos completos da Trilha de Graduação. A seleção levará em conta a qualidade científica, a originalidade, a clareza da apresentação e o impacto potencial na comunidade de linguagens de programação. Os artigos premiados serão destacados durante o simpósio e na divulgação do evento, e seus autores receberão um certificado de premiação.',
+              en: 'To recognize outstanding contributions, **three best paper awards** will be given: two among the Main Track full paper submissions and one among the Undergraduate Track full paper submissions. The selection will take into account scientific quality, originality, clarity of presentation and potential impact on the programming languages community. Award-winning papers will be highlighted during the symposium and in the event\'s communications, and their authors will receive an award certificate.',
+            },
+          ],
         },
       ],
     },
@@ -762,17 +772,78 @@ const SBLP_CALL: SymposiumCall = {
     },
   ],
   milestones: [
-    { label: { pt: 'Envio de resumos', en: 'Abstract submission' }, date: null },
-    { label: { pt: 'Envio de artigos', en: 'Paper submission' }, date: null },
-    { label: { pt: 'Notificação aos autores', en: 'Author notification' }, date: null },
-    { label: { pt: 'Envio da versão final (camera-ready)', en: 'Camera-ready submission' }, date: null },
+    { label: { pt: 'Envio de artigos', en: 'Paper submission' }, date: '2027-05-19' },
+    { label: { pt: 'Notificação aos autores', en: 'Author notification' }, date: '2027-07-07' },
+    { label: { pt: 'Envio da versão final (camera-ready)', en: 'Camera-ready submission' }, date: '2027-08-02' },
   ],
   datesNote: {
-    pt: 'O envio de resumos serve para registrar o artigo (título, autores e resumo), enquanto o envio de artigos é para submeter o PDF completo do trabalho. Todos os prazos são firmes e não serão prorrogados.',
-    en: 'The abstract submission registers the paper (title, authors and abstract), while the paper submission is for uploading the full PDF. All deadlines are firm and will not be extended.',
+    pt: 'Todos os prazos encerram às 23:59, horário Anywhere on Earth (AoE).',
+    en: 'All deadlines end at 23:59, Anywhere on Earth (AoE) time.',
   },
   chairs: PROGRAM_CHAIRS.sblp,
-  committees: [{ members: PENDING_COMMITTEE }],
+  committees: [
+    {
+      members: [
+        { name: 'Adolfo Neto', affiliation: 'UTFPR' },
+        { name: 'Alberto Pardo', affiliation: 'Universidad de la República' },
+        { name: 'Alcides Fonseca', affiliation: 'University of Lisbon' },
+        { name: 'Alejandro Díaz-Caro', affiliation: 'Universidad de la República' },
+        { name: 'Alvaro Moreira', affiliation: 'UFRGS' },
+        { name: 'Anderson Faustino', affiliation: 'UEM' },
+        { name: 'Andre Murbach Maidl', affiliation: 'Elastic' },
+        { name: 'Andre Rauber Du Bois', affiliation: 'UFPEL' },
+        { name: 'Andrei Rimsa', affiliation: 'CEFETMG' },
+        { name: 'Angélica Moreira', affiliation: 'MSR' },
+        { name: 'Artem Pelenitsyn', affiliation: 'Purdue University' },
+        { name: 'Asif Ali Khan', affiliation: 'TU Dresden' },
+        { name: 'Beta Ziliani', affiliation: 'Universidad ORT' },
+        { name: 'Cristian Sottile', affiliation: 'UNQ' },
+        { name: 'Cristiano Damiani Vasconcellos', affiliation: 'UDESC' },
+        { name: 'Dalvan Griebler', affiliation: 'PUCRS' },
+        { name: 'Eduardo Piveta', affiliation: 'UFSM' },
+        { name: 'Elton Máximo Cardoso', affiliation: 'UFJF' },
+        { name: 'Fernando Castor', affiliation: 'University of Twente' },
+        { name: 'Francisco H. Carvalho-Junior', affiliation: 'UFC' },
+        { name: "Francisco Sant'Anna", affiliation: 'UERJ' },
+        { name: 'Frédéric Peschanski', affiliation: 'Sorbonne University, LIP6' },
+        { name: 'Gleifer Vaz Alves', affiliation: 'UTFPR' },
+        { name: 'Hugo Musso Gualandi', affiliation: 'UFRJ' },
+        { name: 'Jerusa Marchi', affiliation: 'UFSC' },
+        { name: 'João Fabrício Filho', affiliation: 'UTFPR Campo Mourão' },
+        { name: 'João Lima', affiliation: 'FAU Erlangen-Nürnberg' },
+        { name: 'João Paulo Fernandes', affiliation: 'NYUAD' },
+        { name: 'José Daniel Garcia Sanchez', affiliation: 'Universidad Carlos III de Madrid' },
+        { name: 'José Wesley Magalhães', affiliation: 'Cadence' },
+        { name: 'Juliana Kaizer Vizzotto', affiliation: 'UFSM' },
+        { name: 'Karina Roggia', affiliation: 'UDESC' },
+        { name: 'Lars Schütze', affiliation: 'TUD' },
+        { name: 'Leopoldo Motta Teixeira', affiliation: 'UFPE' },
+        { name: 'Luigi Soares', affiliation: 'PUC-MG' },
+        { name: 'Mallku Soldevila', affiliation: 'UFMG' },
+        { name: 'Marcelo de Gomensoro Malheiros', affiliation: 'UEM' },
+        { name: 'Marcelo Nogueira', affiliation: 'UFRN' },
+        { name: 'Marcos Vieira', affiliation: 'Universidad de la República' },
+        { name: 'Marjan Mernik', affiliation: 'University of Maribor' },
+        { name: 'Martin A. Musicante', affiliation: 'UFRN' },
+        { name: 'Matilda Lior Steinberg', affiliation: 'UNC' },
+        { name: 'Michael Canesche', affiliation: 'Cadence' },
+        { name: 'Miguel Pagano', affiliation: 'UNC' },
+        { name: 'Nuno Macedo', affiliation: 'Universidade do Minho' },
+        { name: 'Rafael de Santiago', affiliation: 'UFSC' },
+        { name: 'Rafael Dueire Lins', affiliation: 'UFPE' },
+        { name: 'Roberto Ierusalimschy', affiliation: 'PUC-Rio' },
+        { name: 'Rodrigo Geraldo Ribeiro', affiliation: 'UFOP' },
+        { name: 'Rodrigo Hübner', affiliation: 'UTFPR' },
+        { name: 'Rodrigo Machado', affiliation: 'UFRGS' },
+        { name: 'Rogério Aparecido Gonçalves', affiliation: 'UTFPR' },
+        { name: 'Samuel da Silva Feitosa', affiliation: 'UFFS' },
+        { name: 'Sandro Rigo', affiliation: 'UNICAMP' },
+        { name: 'Sérgio Medeiros', affiliation: 'UFRN' },
+        { name: 'Thiago Borges de Oliveira', affiliation: 'UFJ' },
+        { name: 'VenkataKeerthy S', affiliation: 'Microsoft' },
+      ],
+    },
+  ],
 };
 
 /* SBES tracks share most of their call text; only the track name changes.
