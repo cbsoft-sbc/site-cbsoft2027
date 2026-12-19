@@ -60,6 +60,14 @@ describe('OrganizationPage', () => {
     expect(screen.queryByRole('heading', { level: 2, name: 'Comitê Consultivo' })).toBeNull();
     expect(screen.queryByText('A definir')).toBeNull();
 
+    expect(screen.getByRole('heading', { level: 2, name: 'Outras Coordenações' })).toBeTruthy();
+    const otherChairs = screen.getByRole('region', { name: 'Outras Coordenações' });
+    expect(within(otherChairs).getByText('Humberto Torres')).toBeTruthy();
+    expect(within(otherChairs).getByText('Marco Tulio')).toBeTruthy();
+    expect(within(otherChairs).getByText('Guilherme Avelino')).toBeTruthy();
+    expect(within(otherChairs).getByText('Rodrigo Brito')).toBeTruthy();
+    expect(within(otherChairs).getByText('Diego Augusto')).toBeTruthy();
+    expect(within(otherChairs).getByText('Adolfo Neto')).toBeTruthy();
     const website = screen.getByRole('region', { name: 'Website' });
     const team = within(website).getAllByRole('listitem');
     expect(within(team[0]).getByText('Abner Almeida')).toBeTruthy();
@@ -107,7 +115,9 @@ describe('OrganizationPage', () => {
     expect(within(generalOrganization).queryByText('Role to be determined')).toBeNull();
     expect(screen.queryByText('To be determined')).toBeNull();
     expect(screen.getByRole('heading', { level: 2, name: 'Website Development' })).toBeTruthy();
-    expect(screen.getAllByText('PUC Minas')).toHaveLength(3);
+    expect(within(screen.getByRole('region', { name: 'General Organization' })).getByText('PUC Minas')).toBeTruthy();
+    expect(within(screen.getByRole('region', { name: 'Website Development' })).getAllByText('PUC Minas')).toHaveLength(2);
+    expect(screen.getByRole('heading', { level: 2, name: 'Other Coordinations' })).toBeTruthy();
   });
 
   it('scrolls to the committee when opened with #comite', async () => {

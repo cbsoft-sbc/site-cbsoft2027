@@ -327,6 +327,17 @@
     "generalOrganization": "General Organization",
     "website": "Website Development",
     "sbesTrackChairs": "SBES Track Chairs",
+    "eventChairs": "Other Coordinations",
+    "roles": {
+      "industry": "Industry Track (SBES)",
+      "ctd": "CTD-ES (SBES)",
+      "workshops": "Workshops",
+      "artifacts": "Artifacts",
+      "proceedings": "Proceedings",
+      "volunteers": "Volunteers",
+      "webChair": "Web Chair",
+      "publicity": "Communications and Publicity"
+    },
     "tbc": "To be determined"
   },
   "accommodationPage": {

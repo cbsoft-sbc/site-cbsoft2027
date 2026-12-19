@@ -56,3 +56,30 @@ export const SBES_TRACK_CHAIRS = {
     { name: 'Allysson Allex Araújo', affiliation: 'UFCA', photo: 'allyson-araujo.png' },
   ],
 } satisfies Partial<Record<SbesTrackId, CommitteePerson[]>>;
+
+/** Confirmed chairs for additional tracks and congress coordinations. */
+export const EVENT_CHAIRS = {
+  industry: [{ name: 'Humberto Torres', affiliation: 'PUC Minas' }],
+  ctd: [{ name: 'Marco Tulio', affiliation: 'UFMG' }],
+  workshops: [{ name: 'Guilherme Avelino', affiliation: 'UFPI' }],
+  artifacts: [
+    { name: 'Ana Vasconcelos', affiliation: 'UFPE' },
+    { name: 'Anderson Uchôa', affiliation: 'UFCE' },
+  ],
+  proceedings: [
+    { name: 'Eduardo Figueiredo', affiliation: 'UFMG' },
+    { name: 'Juliana Pereira', affiliation: 'PUC-Rio' },
+    { name: 'Saymon', affiliation: 'UFMG' },
+    { name: 'Igor', affiliation: 'PUC-Rio' },
+    { name: 'Anderson Uchôa', affiliation: 'UFCE' },
+  ],
+  volunteers: [
+    { name: 'Eveline Alonso', affiliation: 'PUC Minas' },
+    { name: 'Soraia Lucia', affiliation: 'PUC Minas' },
+  ],
+  webChair: [{ name: 'Rodrigo Brito', affiliation: 'Mercado Livre' }],
+  publicity: [
+    { name: 'Diego Augusto', affiliation: 'PUC Minas' },
+    { name: 'Adolfo Neto', affiliation: 'UTFPR' },
+  ],
+} satisfies Record<string, ConfirmedPerson[]>;
