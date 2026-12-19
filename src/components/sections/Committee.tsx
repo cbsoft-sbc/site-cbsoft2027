@@ -5,6 +5,7 @@ import { useTranslation } from 'react-i18next';
 import { PersonIcon } from '@/components/ui/CallIcons';
 import { Reveal } from '@/components/ui/Reveal';
 import {
+  EVENT_CHAIRS,
   GENERAL_ORGANIZATION,
   SBES_TRACK_CHAIRS,
   WEBSITE_TEAM,
@@ -51,6 +52,7 @@ function PortraitGroup({ title, people, heading: Heading = 'h2' }: {
 export function Committee() {
   const { t } = useTranslation();
   const trackChairsHeadingId = useId();
+  const eventChairsHeadingId = useId();
 
   return (
     <Reveal id="comite" className="committee-section">
@@ -68,6 +70,21 @@ export function Committee() {
                   key={id}
                   heading="h3"
                   title={t(`headerMenu.sbes.tracks.${id}.title`)}
+                  people={chairs}
+                />
+              ))}
+            </div>
+          </section>
+          <section className="committee-portraits" aria-labelledby={eventChairsHeadingId}>
+            <h2 id={eventChairsHeadingId} className="committee-portraits__title">
+              {t('committee.eventChairs')}
+            </h2>
+            <div className="committee-portraits__tracks">
+              {Object.entries(EVENT_CHAIRS).map(([id, chairs]) => (
+                <PortraitGroup
+                  key={id}
+                  heading="h3"
+                  title={t(`committee.roles.${id}`)}
                   people={chairs}
                 />
               ))}

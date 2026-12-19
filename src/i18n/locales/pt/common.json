@@ -327,6 +327,17 @@
     "generalOrganization": "Organização Geral",
     "website": "Website",
     "sbesTrackChairs": "Coordenação das Trilhas do SBES",
+    "eventChairs": "Outras Coordenações",
+    "roles": {
+      "industry": "Trilha da Indústria (SBES)",
+      "ctd": "CTD-ES (SBES)",
+      "workshops": "Workshops",
+      "artifacts": "Artefatos",
+      "proceedings": "Anais (Proceedings)",
+      "volunteers": "Voluntários",
+      "webChair": "Web Chair",
+      "publicity": "Comunicação e Publicidade"
+    },
     "tbc": "A definir"
   },
   "accommodationPage": {
