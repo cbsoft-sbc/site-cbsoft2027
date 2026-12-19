@@ -103,10 +103,10 @@ function event(
  *  announced — every entry currently renders as "a definir". */
 export const AGENDA: Record<SymposiumId, AgendaEvent[]> = {
   sbes: [
-    event('sbes', 'SBES', 'abstract'),
-    event('sbes', 'SBES', 'full'),
-    event('sbes', 'SBES', 'notification'),
-    event('sbes', 'SBES', 'camera'),
+    event('sbes', 'SBES', 'abstract', '2027-04-09'),
+    event('sbes', 'SBES', 'full', '2027-04-16'),
+    event('sbes', 'SBES', 'notification', '2027-06-24'),
+    event('sbes', 'SBES', 'camera', '2027-07-08'),
   ],
   sblp: [
     event('sblp', 'SBLP', 'full', '2027-05-19'),
@@ -145,4 +145,30 @@ const DATE_FORMATTERS: Record<Lang, Intl.DateTimeFormat> = {
 /** "8 de março de 2027" / "March 8, 2027" from an ISO date. */
 export function formatAgendaDate(iso: string, lang: Lang): string {
   return DATE_FORMATTERS[lang].format(new Date(iso));
+}
+
+/** Formats a single ISO date or an inclusive ISO date range. */
+export function formatAgendaDateRange(startIso: string, endIso: string | undefined, lang: Lang): string {
+  if (!endIso) return formatAgendaDate(startIso, lang);
+  const start = new Date(startIso);
+  const end = new Date(endIso);
+  if (
+    start.getUTCFullYear() === end.getUTCFullYear() &&
+    start.getUTCMonth() === end.getUTCMonth()
+  ) {
+    const startDay = start.getUTCDate();
+    const endDay = end.getUTCDate();
+    if (lang === 'pt') {
+      const monthYear = new Intl.DateTimeFormat('pt-BR', {
+        month: 'long',
+        year: 'numeric',
+        timeZone: 'UTC',
+      }).format(end);
+      return `${startDay} a ${endDay} de ${monthYear}`;
+    }
+    const month = new Intl.DateTimeFormat('en-US', { month: 'long', timeZone: 'UTC' }).format(end);
+    return `${month} ${startDay}–${endDay}, ${end.getUTCFullYear()}`;
+  }
+  const sep = lang === 'pt' ? ' a ' : ' – ';
+  return `${formatAgendaDate(startIso, lang)}${sep}${formatAgendaDate(endIso, lang)}`;
 }
