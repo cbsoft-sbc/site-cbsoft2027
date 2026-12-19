@@ -116,9 +116,12 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(container.textContent).toContain('A Trilha de Educação do SBES 2027 adota um processo de revisão duplo-anônimo');
+    expect(container.textContent).toContain('no mínimo, 6 e, no máximo, 10 páginas destinadas ao conteúdo científico');
+    expect(container.textContent).toContain('O artigo completo não deverá exceder 12 páginas.');
     expect(container.textContent).toContain('4 de maio de 2027');
     expect(container.textContent).toContain('20 de julho de 2027');
-    expect(screen.getByRole('link', { name: 'JEMS 3' }).getAttribute('href')).toBe(
+    expect(screen.getByRole('heading', { level: 2, name: 'Transparência e Integridade Científica' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'sistema JEMS 3' }).getAttribute('href')).toBe(
       'https://jems3.sbc.org.br/sbes-education2027',
     );
     expect(container.textContent).not.toMatch(/2026|São Paulo|Awdren|Carla Bezerra/);

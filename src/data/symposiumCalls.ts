@@ -858,50 +858,6 @@ const SBES_RESEARCH: TrackName = { pt: 'Trilha de Pesquisa', en: 'Research Track
 const SBES_EDUCATION: TrackName = { pt: 'Trilha de Educação', en: 'Education Track' };
 const SBES_TOOLS: TrackName = { pt: 'Trilha de Ferramentas', en: 'Tools Track' };
 
-const sbesOpenScience = (track: TrackName): CallSection => ({
-  title: { pt: 'Políticas de Ciência Aberta', en: 'Open Science Policies' },
-  blocks: [
-    {
-      kind: 'p',
-      text: {
-        pt: 'O SBES 2027 incentiva autores a adotarem princípios e práticas de Ciência Aberta, buscando promover a transparência, a replicabilidade e a reprodutibilidade na pesquisa. Encorajamos todos os autores contribuintes a divulgarem dados/artefatos (anonimizados e curados) para aumentar a reprodutibilidade e replicabilidade. Reconhecemos que a reprodutibilidade ou replicabilidade não é um objetivo em pesquisas qualitativas e que, assim como em estudos industriais, estudos qualitativos frequentemente enfrentam desafios ao compartilhar dados de pesquisa.',
-        en: 'SBES 2027 encourages authors to adopt Open Science principles and practices, promoting transparency, replicability and reproducibility in research. We encourage all contributing authors to disclose (anonymized and curated) data/artefacts to increase reproducibility and replicability. We recognize that reproducibility or replicability is not a goal of qualitative research and that, as with industrial studies, qualitative studies often face challenges in sharing research data.',
-      },
-    },
-    {
-      kind: 'p',
-      text: {
-        pt: `Nesse contexto, seguindo eventos internacionais da área, na submissão à ${track.pt}, os autores devem criar uma seção não numerada intitulada "Disponibilidade de Artefatos" após a seção de "Conclusão" e:`,
-        en: `In this context, following international events in the field, authors submitting to the ${track.en} must add an unnumbered section titled "Artifact Availability" after the "Conclusion" section and:`,
-      },
-    },
-    {
-      kind: 'list',
-      items: [
-        {
-          pt: 'disponibilizar seu(s) artefato(s) ao Comitê de Programa (via upload de material suplementar ou um link para um repositório anônimo) e fornecer instruções sobre como acessar esses dados no artigo; ou',
-          en: 'make their artefact(s) available to the Program Committee (by uploading supplementary material or linking to an anonymous repository) and explain in the paper how to access this data; or',
-        },
-        {
-          pt: 'incluir no artigo uma declaração explícita sobre por que isso não é possível ou desejável; e',
-          en: 'include in the paper an explicit statement on why this is not possible or desirable; and',
-        },
-        {
-          pt: 'indicar por que não pretendem tornar seus dados ou materiais de estudo publicamente disponíveis após a aceitação, se for o caso. O entendimento padrão é que os dados ou outros artefatos estarão publicamente disponíveis após a aceitação de um artigo.',
-          en: 'state why they do not intend to make their data or study materials publicly available after acceptance, if that is the case. The default understanding is that data or other artefacts will be publicly available once a paper is accepted.',
-        },
-      ],
-    },
-    {
-      kind: 'p',
-      text: {
-        pt: `O documento "SBES 2027 - Políticas de Ciência Aberta" (a ser divulgado) apresenta princípios e práticas de Ciência Aberta para apoiar os autores da ${track.pt} do SBES. Durante a preparação do artigo, dúvidas podem ser encaminhadas aos Coordenadores de Ciência Aberta do SBES 2027, sem incorrer em quebra de anonimização do artigo.`,
-        en: `The document "SBES 2027 - Open Science Policies" (to be announced) presents Open Science principles and practices to support authors of the SBES ${track.en}. While preparing the paper, questions can be sent to the SBES 2027 Open Science Chairs without breaking the paper's anonymity.`,
-      },
-    },
-  ],
-});
-
 const SBES_AI_POLICY: CallSection = {
   title: {
     pt: 'Sobre o uso de IA (Inteligência Artificial) ou Tecnologias Assistidas por IA em Trabalhos de Pesquisa',
@@ -1090,45 +1046,6 @@ const SBES_TEMPLATE_BLOCKS: CallBlock[] = [
   { kind: 'code', code: '\\documentclass[sigconf,anonymous]{acmart}' },
   ...SBES_CONFERENCE_BLOCKS,
 ];
-
-const sbesPreparation = (track: TrackName, jemsUrl?: string): CallSection => ({
-  title: { pt: 'Preparação e Submissão de Artigos', en: 'Paper Preparation and Submission' },
-  blocks: [
-    {
-      kind: 'p',
-      text: {
-        pt: `Os autores devem enviar trabalhos originais que não tenham sido publicados em outro lugar, nem que estejam sob revisão. Os artigos para a ${track.pt} do SBES 2027 podem ser escritos em português ou inglês, sendo que artigos em inglês proporcionam maior visibilidade internacional.`,
-        en: `Authors must submit original work that has not been published elsewhere and is not under review. Papers for the SBES 2027 ${track.en} may be written in Portuguese or English; papers in English get greater international visibility.`,
-      },
-    },
-    ...SBES_TEMPLATE_BLOCKS,
-    {
-      kind: 'p',
-      text: {
-        pt: jemsUrl
-          ? `Os artigos devem ter no máximo 10 páginas, incluindo todas as figuras, tabelas e agradecimentos, e 2 páginas adicionais para referências bibliográficas. Os artigos devem ser registrados e submetidos no sistema [JEMS 3](${jemsUrl}).`
-          : 'Os artigos devem ter no máximo 10 páginas, incluindo todas as figuras, tabelas e agradecimentos, e 2 páginas adicionais para referências bibliográficas. Os artigos devem ser registrados e submetidos no sistema JEMS 3 (link a ser divulgado).',
-        en: jemsUrl
-          ? `Papers must have at most 10 pages, including all figures, tables and acknowledgements, plus 2 additional pages for references. Papers must be registered and submitted through the [JEMS 3 system](${jemsUrl}).`
-          : 'Papers must have at most 10 pages, including all figures, tables and acknowledgements, plus 2 additional pages for references. Papers must be registered and submitted through the JEMS 3 system (link to be announced).',
-      },
-    },
-    {
-      kind: 'list',
-      items: [
-        { pt: '**Registro do artigo:** Deve-se informar o título, autores, resumo, tópicos de interesse e idioma do artigo.', en: '**Paper registration:** Provide the title, authors, abstract, topics of interest and language of the paper.' },
-        { pt: '**Submissão do artigo completo:** Deve-se submeter o arquivo em formato PDF contendo o artigo.', en: '**Full paper submission:** Submit the PDF file containing the paper.' },
-      ],
-    },
-    {
-      kind: 'p',
-      text: {
-        pt: `A publicação de artigos aceitos na ${track.pt} requer a inscrição de pelo menos um de seus autores no CBSoft 2027 (segundo as regras de inscrição estabelecidas pela organização local do evento), bem como a apresentação do artigo presencialmente durante o SBES 2027. Os artigos que não forem apresentados não serão incluídos nos anais do SBES 2027.`,
-        en: `Publication of papers accepted in the ${track.en} requires at least one of the authors to register for CBSoft 2027 (under the registration rules set by the local organizers) and to present the paper in person during SBES 2027. Papers that are not presented will not be included in the SBES 2027 proceedings.`,
-      },
-    },
-  ],
-});
 
 const sbesAnonymisation = (track: TrackName): CallSection => ({
   title: { pt: 'Anonimização', en: 'Anonymization' },
@@ -1636,12 +1553,126 @@ const SBES_EDUCATION_CALL: SymposiumCall = {
         },
       ],
     },
-    sbesOpenScience(SBES_EDUCATION),
-    SBES_AI_POLICY,
-    sbesPreparation(SBES_EDUCATION, SBES_EDUCATION_JEMS_URL),
+    {
+      title: { pt: 'Políticas de Ciência Aberta', en: 'Open Science Policies' },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'O SBES 2027 incentiva autores a adotarem princípios e práticas de Ciência Aberta, buscando promover a transparência, a replicabilidade e a reprodutibilidade na pesquisa. Encorajamos todos os autores contribuintes a divulgarem dados/artefatos (anonimizados e curados) para aumentar a reprodutibilidade e replicabilidade. Reconhecemos que a reprodutibilidade ou replicabilidade não é um objetivo em pesquisas qualitativas e que, assim como em estudos industriais, estudos qualitativos frequentemente enfrentam desafios ao compartilhar dados de pesquisa.',
+            en: 'SBES 2027 encourages authors to adopt Open Science principles and practices to promote transparency, replicability, and reproducibility in research. We encourage all contributing authors to disclose anonymized and curated data or artifacts to enhance reproducibility and replicability. We recognize that reproducibility or replicability is not an objective in qualitative research and that, as in industrial studies, qualitative studies often face challenges when sharing research data.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Nesse contexto, seguindo eventos internacionais da área, na submissão à Trilha de Educação, os autores **devem** criar uma seção não numerada intitulada "Disponibilidade de Artefatos" após a seção de "Conclusão" e:',
+            en: 'In this context, following international events in the field, submissions to the Education Track must include an unnumbered section titled "Artifact Availability" after the "Conclusion" section and must:',
+          },
+        },
+        {
+          kind: 'list',
+          items: [
+            {
+              pt: 'disponibilizar seu(s) artefato(s) ao Comitê de Programa (via upload de material suplementar ou um link para um repositório anônimo) e fornecer instruções sobre como acessar esses dados no artigo; ou',
+              en: 'make their artifact or artifacts available to the Program Committee (via upload of supplementary material or a link to an anonymous repository) and provide instructions in the paper on how to access these data, or',
+            },
+            {
+              pt: 'incluir no artigo uma declaração explícita sobre por que isso não é possível ou desejável; e',
+              en: 'include an explicit statement in the paper explaining why this is not possible or desirable, and',
+            },
+            {
+              pt: 'indicar por que não pretendem tornar seus dados ou materiais de estudo publicamente disponíveis após a aceitação, se for o caso. O entendimento padrão é que os dados ou outros artefatos estarão publicamente disponíveis após a aceitação de um artigo.',
+              en: 'indicate why they do not intend to make their data or study materials publicly available after acceptance, if applicable. The default expectation is that data or other artifacts will be made publicly available after a paper is accepted.',
+            },
+          ],
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: `O documento "[SBES 2027 - Políticas de Ciência Aberta](${SBES_OPEN_SCIENCE_URL})" apresenta princípios e práticas de Ciência Aberta para apoiar os autores da Trilha de Educação do SBES. Durante a preparação do artigo, dúvidas podem ser encaminhadas aos Coordenadores de Ciência Aberta do SBES 2027, sem incorrer em quebra de anonimização do artigo.`,
+            en: `The document [SBES 2027 – Open Science Policies](${SBES_OPEN_SCIENCE_URL}) presents Open Science principles and practices to support authors submitting to the SBES Education Track. During paper preparation, any questions may be directed to the SBES 2027 Open Science Chairs without compromising the anonymity of the submission.`,
+          },
+        },
+      ],
+    },
+    {
+      title: { pt: 'Preparação e Submissão de Artigos', en: 'Paper Preparation and Submission' },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os autores devem enviar trabalhos originais que não tenham sido publicados em outro lugar, nem que estejam sob revisão. Os artigos para a Trilha de Educação do SBES 2027 podem ser escritos em português ou inglês, sendo que artigos em inglês proporcionam maior visibilidade internacional.',
+            en: 'Papers can be written in Portuguese or English. Submitted papers must not have been simultaneously submitted to any other forum (conference or journal), nor must they have been published elsewhere. Submissions in English are strongly encouraged, as the symposium proceedings will be indexed in a digital library. Papers written in Portuguese must include an abstract in English.',
+          },
+        },
+        ...SBES_TEMPLATE_BLOCKS,
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os artigos deverão conter, no mínimo, 6 e, no máximo, 10 páginas destinadas ao conteúdo científico, incluindo textos, figuras, tabelas e apêndices, sendo permitidas até 2 páginas adicionais destinadas exclusivamente às seções de Disponibilidade de Artefatos, Cuidados Éticos, Declaração de Uso de IA, Agradecimentos e Referências. As primeiras três seções adicionais devem ser localizadas, nesta ordem, imediatamente antes da seção de Referências. O artigo completo não deverá exceder 12 páginas.',
+            en: 'Papers must contain a minimum of 6 and a maximum of 10 pages of scientific content, including text, figures, tables, and appendices. Up to 2 additional pages are allowed exclusively for the following sections: Artifact Availability, Ethical Considerations, AI Use Statement, Acknowledgments, and References. The first three of these additional sections must appear in the specified order, immediately before the References section. The complete paper must not exceed 12 pages.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: `Os artigos devem ser registrados e submetidos no [sistema JEMS 3](${SBES_EDUCATION_JEMS_URL}).`,
+            en: `Papers must be registered and submitted through the [JEMS 3 system](${SBES_EDUCATION_JEMS_URL}).`,
+          },
+        },
+        {
+          kind: 'list',
+          items: [
+            { pt: '**Registro do artigo:** Deve-se informar o título, autores, resumo, tópicos de interesse e idioma do artigo.', en: '**Paper registration:** The title, authors, abstract, topics of interest, and language of the paper must be informed.' },
+            { pt: '**Submissão do artigo completo:** Deve-se submeter o arquivo em formato PDF contendo o artigo.', en: '**Submission of the complete paper:** You must submit the file in PDF format containing the paper.' },
+          ],
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'A publicação de artigos aceitos na Trilha de Educação requer a inscrição de pelo menos um de seus autores no CBSoft 2027 (segundo as regras de inscrição estabelecidas pela organização local do evento), bem como a apresentação do artigo **presencialmente** durante o SBES 2027. Os artigos que não forem apresentados não serão incluídos nos anais do SBES 2027.',
+            en: 'The publication of accepted papers in the Education Track requires that at least one author be registered for CBSoft 2027 (according to the registration rules established by the local organizing committee) and that the paper be presented **in person** during SBES 2027. Papers that are not presented will not be included in the SBES 2027 proceedings.',
+          },
+        },
+      ],
+    },
     ethicsSection,
     sbesAnonymisation(SBES_EDUCATION),
-    sbesDisqualification(SBES_EDUCATION),
+    {
+      ...SBES_AI_STATEMENT_2027,
+      title: {
+        pt: 'Sobre o uso de IA (Inteligência Artificial) ou Tecnologias Assistidas por IA em Trabalhos de Educação',
+        en: 'On the Use of AI (Artificial Intelligence) or AI-Assisted Technologies in Education Papers',
+      },
+    },
+    SBES_TRANSPARENCY_2027,
+    {
+      title: { pt: 'Desclassificação de Artigos', en: 'Desk Rejection' },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'Artigos fora do escopo da Trilha de Educação do SBES 2027, ou que não estiverem em conformidade com as instruções de preparação, formatação, anonimização e submissão aplicáveis à respectiva trilha, estabelecidas nesta chamada de trabalhos podem ser desclassificados e rejeitados sem passar pelo processo de revisão. Isso inclui a estrutura de seções obrigatórias do artigo. Nesta edição, serão introduzidas duas novas seções relacionadas à transparência e à integridade científica: Cuidados Éticos e Declaração de Uso de IA. Essas seções complementam aquelas já adotadas nas edições anteriores: Disponibilidade de Artefatos, Agradecimentos e Referências.',
+            en: 'Papers that fall outside the scope of the SBES 2027 Education Track or fail to comply with the paper preparation, formatting, anonymization, and submission instructions established in this call for papers may be desk-rejected without undergoing peer review. This includes compliance with the mandatory section structure. In this edition, two new sections related to transparency and scientific integrity will be introduced: Ethical Considerations and AI Use Statement. These sections complement those already adopted in previous editions: Artifact Availability, Acknowledgments, and References.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Se uma submissão simultânea ou publicação prévia em outro fórum (evento ou periódico) de artigo submetido ao SBES for identificada e reportada a qualquer tempo, o artigo será rejeitado e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES. Além disso, os organizadores do outro fórum serão comunicados sobre a ocorrência.',
+            en: 'If a previous publication of the paper or simultaneous submission for a refereed venue (event or journal) is reported, the paper will be rejected and authors may be prevented from submitting papers in future SBES editions. Still, the organizers of the other venue will be communicated about the event.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Caso sejam observadas evidências da utilização de ferramentas de IA generativa na submissão que não esteja em conformidade com as recomendações para o uso de IA generativa especificadas nesta chamada, o artigo será rejeitado sem revisão e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES.',
+            en: 'If evidence is found that generative AI tools were used in the submission in ways that do not comply with the guidelines for the use of generative AI in this call, the paper will be rejected without review, and the authors may be prevented from submitting papers in future SBES editions.',
+          },
+        },
+      ],
+    },
     {
       title: { pt: 'Revisão de Artigos', en: 'Paper Review' },
       blocks: [
