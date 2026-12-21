@@ -165,7 +165,8 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(screen.getByText(call.datesNote!.pt)).toBeTruthy();
-    expect(screen.getAllByText('A definir')).toHaveLength(call.milestones.length + call.chairs.length + memberCount(call));
+    expect(screen.getByText('Humberto Torres')).toBeTruthy();
+    expect(screen.getAllByText('A definir')).toHaveLength(call.milestones.length + 1 + memberCount(call));
     expect(container.textContent).not.toMatch(/2026|Aniche|Alura|Nubank/);
   });
 
@@ -189,7 +190,8 @@ describe('SymposiumCallPage', () => {
     }
     expect(screen.getByRole('heading', { level: 2, name: 'Comitê Avaliador das Dissertações' })).toBeTruthy();
     expect(screen.getByRole('heading', { level: 2, name: 'Comitê Avaliador das Teses' })).toBeTruthy();
-    expect(screen.getAllByText('A definir')).toHaveLength(call.milestones.length + call.chairs.length + memberCount(call));
+    expect(screen.getByText('Marco Tulio')).toBeTruthy();
+    expect(screen.getAllByText('A definir')).toHaveLength(call.milestones.length + 1 + memberCount(call));
     expect(container.textContent).not.toMatch(/2025|SBES 2026|\bII Mostra|Felizardo|Travassos/);
   });
 

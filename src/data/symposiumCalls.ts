@@ -1,7 +1,7 @@
 import type { Localized } from '@/lib/localized';
 import type { SymposiumId } from './symposia';
 import type { SbesTrackId } from './sbesTracks';
-import { PROGRAM_CHAIRS, SBES_TRACK_CHAIRS } from './committee';
+import { EVENT_CHAIRS, PROGRAM_CHAIRS, SBES_TRACK_CHAIRS } from './committee';
 
 /**
  * Per-symposium calls for papers (/<symposium>/chamada). A symposium whose
@@ -2380,7 +2380,7 @@ const SBES_INDUSTRY_CALL: SymposiumCall = {
     pt: 'Nota: Os deadlines de todas as datas são fixos e eles não serão postergados.',
     en: 'Note: all deadlines are fixed and will not be extended.',
   },
-  chairs: [PENDING_MEMBER],
+  chairs: [...EVENT_CHAIRS.industry, PENDING_MEMBER],
   committees: [{ members: PENDING_COMMITTEE }],
 };
 
@@ -2808,7 +2808,7 @@ const SBES_CTD_CALL: SymposiumCall = {
     { label: { pt: 'Notificação de classificação', en: 'Ranking notification' }, date: null },
     { label: { pt: 'Data-limite para envio da versão final', en: 'Camera-ready deadline' }, date: null },
   ],
-  chairs: [PENDING_MEMBER],
+  chairs: [...EVENT_CHAIRS.ctd, PENDING_MEMBER],
   committees: [
     {
       title: { pt: 'Comitê Avaliador das Dissertações', en: 'Dissertations Evaluation Committee' },
