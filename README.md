@@ -50,8 +50,18 @@ src/
 O site oficial fica em https://icei.pucminas.br/cbsoft27/, e o `base` padrão do
 Vite é `/cbsoft27/`. Para outro caminho, defina `VITE_BASE` no build.
 
-### GitHub Pages
+### cbsoft.sbc.org.br/2027/
 
-`.github/workflows/deploy.yml` faz build e publica `dist/` a cada push na `main`,
-com `VITE_BASE=/cbsoft/` (project page). Para domínio próprio, defina
-`VITE_BASE=/` no workflow.
+Build com `VITE_BASE=/2027/` e envio de `dist/` por rsync (com a VPN ligada):
+
+```bash
+VITE_BASE=/2027/ npm run build
+rsync -avzO --delete dist/ <usuario>@www2.sbc.org.br:/wwwsbc/cbsoft/public_html/2027/
+```
+
+O build gera o `.htaccess` do fallback de rotas do Apache.
+
+### CI
+
+`.github/workflows/ci.yml` roda lint, testes e build a cada push na `main` e
+em cada pull request. Ele não publica o site.
