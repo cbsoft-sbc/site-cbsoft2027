@@ -856,7 +856,6 @@ type TrackName = Localized;
 
 const SBES_RESEARCH: TrackName = { pt: 'Trilha de Pesquisa', en: 'Research Track' };
 const SBES_EDUCATION: TrackName = { pt: 'Trilha de Educação', en: 'Education Track' };
-const SBES_TOOLS: TrackName = { pt: 'Trilha de Ferramentas', en: 'Tools Track' };
 
 const SBES_AI_POLICY: CallSection = {
   title: {
@@ -1090,33 +1089,6 @@ const sbesAnonymisation = (track: TrackName): CallSection => ({
       text: {
         pt: `Dúvidas sobre a preparação de artigos segundo as regras de anonimização da ${track.pt} do SBES podem ser enviadas aos Coordenadores do Comitê de Programa.`,
         en: `Questions about preparing papers under the anonymization rules of the SBES ${track.en} can be sent to the Program Committee Chairs.`,
-      },
-    },
-  ],
-});
-
-const sbesDisqualification = (track: TrackName): CallSection => ({
-  title: { pt: 'Desclassificação de Artigos', en: 'Paper Disqualification' },
-  blocks: [
-    {
-      kind: 'p',
-      text: {
-        pt: `Artigos fora do escopo da ${track.pt} do SBES 2027 ou que não estiverem em conformidade com o formato exigido e as regras de anonimização serão desclassificados e rejeitados sem passar pelo processo de revisão.`,
-        en: `Papers outside the scope of the SBES 2027 ${track.en}, or that do not comply with the required format and anonymization rules, will be disqualified and rejected without review.`,
-      },
-    },
-    {
-      kind: 'p',
-      text: {
-        pt: 'Se uma submissão simultânea ou publicação prévia em outro fórum (evento ou periódico) de artigo submetido ao SBES for identificada e reportada a qualquer tempo, o artigo será rejeitado e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES. Além disso, os organizadores do outro fórum serão comunicados sobre a ocorrência.',
-        en: 'If a simultaneous submission or prior publication in another venue (conference or journal) of a paper submitted to SBES is identified and reported at any time, the paper will be rejected and the authors may be barred from submitting to the next editions of SBES. The organizers of the other venue will also be notified.',
-      },
-    },
-    {
-      kind: 'p',
-      text: {
-        pt: 'Caso sejam observadas evidências da utilização de ferramentas de IA generativa na submissão que não esteja em conformidade com as recomendações para o uso de IA generativa especificadas nesta chamada, o artigo será rejeitado sem revisão e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES.',
-        en: 'If there is evidence that generative AI tools were used in the submission in a way that does not comply with the generative AI recommendations in this call, the paper will be rejected without review and the authors may be barred from submitting to the next editions of SBES.',
       },
     },
   ],
@@ -2052,11 +2024,11 @@ const SBES_IDEAS_CALL: SymposiumCall = {
 const SBES_TOOLS_CALL: SymposiumCall = {
   intro: [
     {
-      pt: 'A Trilha de Ferramentas é uma parte importante do Simpósio Brasileiro de Engenharia de Software (SBES). O objetivo desta trilha é fornecer um fórum para apresentação e demonstração de ferramentas que visam dar suporte a qualquer aspecto relacionado à engenharia de software. A trilha consiste em apresentações teóricas e demonstrações de ferramentas, favorecendo a discussão entre os autores das ferramentas e os participantes do SBES, tanto da academia quanto da indústria.',
-      en: 'The Tools Track is an important part of the Brazilian Symposium on Software Engineering (SBES). Its goal is to provide a forum for presenting and demonstrating tools that support any aspect of software engineering. The track consists of talks and tool demonstrations, fostering discussion between tool authors and SBES participants from both academia and industry.',
+      pt: 'A Trilha de Ferramentas é parte importante do Simpósio Brasileiro de Engenharia de Software (SBES). O objetivo desta trilha é oferecer um fórum para apresentar e demonstrar ferramentas que dão suporte a qualquer aspecto relacionado à pesquisa e à prática de engenharia de software. A trilha consiste em apresentações teóricas e demonstrações de ferramentas, favorecendo a discussão entre os autores das ferramentas e os participantes do SBES, tanto da academia quanto da indústria.',
+      en: 'The Tools Track is an important part of the Brazilian Symposium on Software Engineering (SBES). Its goal is to provide a forum for presenting and demonstrating tools that support any aspect related to software engineering research and practice. The track consists of talks and tool demonstrations, fostering discussion between tool authors and SBES participants from both academia and industry.',
     },
     {
-      pt: 'Pesquisadores são encorajados a submeter ferramentas resultantes de seus projetos de pesquisa aplicada, enquanto profissionais podem apresentar ferramentas comerciais ou internas que trouxeram ganhos de produtividade e/ou qualidade a processos de desenvolvimento de software.',
+      pt: 'Pesquisadores são incentivados a submeter ferramentas resultantes de seus projetos de pesquisa aplicada, enquanto profissionais podem apresentar ferramentas comerciais ou internas que trouxeram ganhos de produtividade e/ou qualidade aos processos de desenvolvimento de software.',
       en: 'Researchers are encouraged to submit tools resulting from their applied research projects, while practitioners may present commercial or in-house tools that brought productivity and/or quality gains to software development processes.',
     },
   ],
@@ -2082,14 +2054,14 @@ const SBES_TOOLS_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'Cada submissão consiste em um artigo acompanhado por um vídeo de demonstração da ferramenta. A submissão de trabalhos deve estar em conformidade com as seguintes instruções de envio e formatação:',
+            pt: 'Cada submissão consiste em um artigo acompanhado de um vídeo de demonstração da ferramenta. A submissão de trabalhos deve estar em conformidade com as seguintes instruções de envio e formatação:',
             en: 'Each submission consists of a paper accompanied by a demonstration video of the tool. Submissions must comply with the following submission and formatting instructions:',
           },
         },
         {
           kind: 'list',
           items: [
-            { pt: 'O artigo deve ser original e não estar submetido ou ter sido publicado em outros veículos acadêmicos.', en: 'The paper must be original and not under submission or published in other academic venues.' },
+            { pt: 'O artigo deve ser original e não ter sido submetido ou publicado em outros veículos acadêmicos.', en: 'The paper must be original and not under submission or published in other academic venues.' },
             { pt: 'O artigo deve incluir claramente:', en: 'The paper must clearly include:' },
           ],
         },
@@ -2104,23 +2076,54 @@ const SBES_TOOLS_CALL: SymposiumCall = {
             { pt: 'Tipo de licença de software.', en: 'The type of software licence.' },
           ],
         },
-        SBES_TEMPLATE_INTRO,
+        {
+          kind: 'p',
+          text: {
+            pt: `Os artigos devem ser submetidos em formato Adobe Portable Document Format (PDF) e seguir estritamente o [modelo da conferência](${SBES_TEMPLATE_URL}). É importante salientar que, embora esse modelo seja uma adaptação do formato adotado pela ACM para conferências, o modelo original (ACM_SigConf) **não** deve ser utilizado. Esse mesmo modelo adaptado será usado em todos os simpósios e workshops integrantes do CBSoft 2027.`,
+            en: `Papers must be submitted in Adobe Portable Document Format (PDF) and must strictly follow the [conference template](${SBES_TEMPLATE_URL}). Please note that, although this template is an adaptation of the ACM conference format, the original ACM template (ACM_SigConf) must **not** be used. This same adapted template will be used by all symposia and workshops that are part of CBSoft 2027.`,
+          },
+        },
         { kind: 'code', code: '\\documentclass[sigconf]{acmart}' },
-        ...SBES_CONFERENCE_BLOCKS,
+        {
+          kind: 'p',
+          text: {
+            pt: 'Para todas as Trilhas do SBES 2027, deverá ainda ser utilizado o seguinte comando contendo as informações do evento:',
+            en: 'For all SBES 2027 tracks, the following command containing the event information must also be included:',
+          },
+        },
+        {
+          kind: 'code',
+          code: '\\acmConference[SBES 2027]{41st Brazilian Symposium on Software Engineering}{September 27-- October 01, 2027}{Belo Horizonte, MG, Brazil}',
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Orienta-se que todos os autores consultem o checklist disponível no final do arquivo samples/cbsoft-acm-like.tex para garantir que seus artigos estejam em conformidade com o modelo e as instruções fornecidas.',
+            en: 'Authors are advised to consult the checklist available at the end of the samples/cbsoft-acm-like.tex file to ensure that their papers comply with the template and the instructions provided.',
+          },
+        },
         {
           kind: 'list',
           items: [
             {
-              pt: 'Os artigos devem ter, no máximo, 6 (seis) páginas, incluindo textos, figuras (em boa qualidade), tabelas e apêndices, sendo permitidas até 2 páginas adicionais destinadas exclusivamente às seções de Disponibilidade de Artefatos, Cuidados Éticos, Declaração de Uso de IA, Agradecimentos e Referências. As quatro primeiras seções adicionais devem aparecer, nesta ordem, imediatamente antes da seção de Referências. O artigo completo não deve exceder 8 páginas.',
+              pt: 'Os artigos devem ter, no máximo, 6 (seis) páginas, incluindo textos, figuras (em boa qualidade), tabelas e apêndices e agradecimentos, sendo permitidas até 2 páginas adicionais destinadas exclusivamente às seções de Disponibilidade de Artefatos, Cuidados Éticos, Declaração de Uso de IA, Agradecimentos e Referências. As quatro primeiras seções adicionais devem aparecer, nesta ordem, imediatamente antes da seção de Referências. O artigo completo não deve exceder 8 páginas.',
               en: 'Papers must have at most 6 (six) pages, including text, (good-quality) figures, tables, and appendices. Up to 2 additional pages are allowed exclusively for the Artifact Availability, Ethical Considerations, AI Use Statement, Acknowledgments, and References sections. The first four additional sections must appear, in this order, immediately before the References section. The complete paper must not exceed 8 pages.',
             },
             {
-              pt: 'Um link para um vídeo de demonstração com alta resolução com áudio descrevendo os passos (os detalhes da funcionalidade da ferramenta devem estar claramente visíveis) DEVE constar no final do resumo do artigo. O vídeo de demonstração deve ter duração de três a cinco minutos e deve mostrar o uso da ferramenta, destacando suas principais contribuições. O vídeo deve também fornecer uma visão geral da ferramenta, seus objetivos e usuários em potencial, além das principais características e resultados.',
-              en: 'A link to a high-resolution demonstration video with audio describing the steps (details of the tool\'s functionality must be clearly visible) MUST appear at the end of the paper\'s abstract. The demonstration video must be three to five minutes long and show the tool in use, highlighting its main contributions. The video must also give an overview of the tool, its goals and potential users, as well as its main features and results.',
+              pt: 'Os artigos podem ser escritos em português ou inglês. Os artigos devem ser submetidos em formato PDF.',
+              en: 'Papers may be written in Portuguese or English. Papers must be submitted in PDF format.',
             },
             {
-              pt: 'O vídeo de demonstração deve ser hospedado em um local com armazenamento permanente (repositórios digitais preservados, como [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Encoraja-se também hospedar uma versão do vídeo em plataformas de streaming (por exemplo, YouTube, Vimeo) para facilitar a visualização dos revisores e do público em geral.',
-              en: 'The demonstration video must be hosted with permanent storage (preserved digital repositories such as [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Hosting a copy on streaming platforms (e.g. YouTube, Vimeo) is also encouraged, to make viewing easier for reviewers and the public.',
+              pt: 'Um link para um vídeo de demonstração em alta resolução, com áudio descrevendo os passos (os detalhes da funcionalidade da ferramenta devem estar claramente visíveis) DEVE constar no final do resumo do artigo.',
+              en: 'A link to a high-resolution demonstration video, with audio describing the steps (details of the tool\'s functionality must be clearly visible), MUST appear at the end of the paper\'s abstract.',
+            },
+            {
+              pt: 'O vídeo de demonstração deve ter de três a cinco minutos e mostrar o uso da ferramenta, destacando suas principais contribuições. O vídeo também deve apresentar uma visão geral da ferramenta, seus objetivos e usuários em potencial, além de suas principais características e resultados.',
+              en: 'The demonstration video must be three to five minutes long and show the tool in use, highlighting its main contributions. The video must also give an overview of the tool, its goals and potential users, as well as its main features and results.',
+            },
+            {
+              pt: 'O vídeo deve ser hospedado em um local com armazenamento permanente (repositórios digitais preservados, como [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Encoraja-se também hospedar uma versão do vídeo em plataformas de streaming (por exemplo, YouTube, Vimeo) para facilitar a visualização dos revisores e do público em geral.',
+              en: 'The video must be hosted with permanent storage (preserved digital repositories such as [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Hosting a copy on streaming platforms (e.g. YouTube, Vimeo) is also encouraged, to make viewing easier for reviewers and the public.',
             },
             {
               pt: 'Os autores são fortemente incentivados a tornar o código e os conjuntos de dados de suas ferramentas acadêmicas de código aberto e a fornecer um URL para eles na submissão. Mais uma vez, deve-se dar preferência ao uso de repositórios digitais preservados (por exemplo, [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/)). No caso de ferramentas internas, os autores são aconselhados a explicar claramente por que manter a ferramenta proprietária em vez de open source.',
@@ -2131,43 +2134,119 @@ const SBES_TOOLS_CALL: SymposiumCall = {
               en: 'The demonstration must present the tool with audio in the same language the paper is written in.',
             },
             {
-              pt: 'A Trilha de Ferramentas usará o modelo de revisão anônima simples ("single-anonymous") e, portanto, as identidades dos autores devem aparecer nos materiais enviados.',
-              en: 'The Tools Track will use single-anonymous review, so the authors\' identities must appear in the submitted materials.',
+              pt: 'A Trilha de Ferramentas usará o modelo de revisão anônima simples ("single-anonymous") e, portanto, as identidades dos autores DEVEM aparecer nos materiais enviados.',
+              en: 'The Tools Track will use single-anonymous review, so the authors\' identities MUST appear in the submitted materials.',
             },
             {
-              pt: 'Os artigos devem ser submetidos eletronicamente por meio do JEMS 3 (link a ser divulgado).',
-              en: 'Papers must be submitted electronically through JEMS 3 (link to be announced).',
+              pt: 'Os artigos devem ser submetidos eletronicamente pelo JEMS 3.',
+              en: 'Papers must be submitted electronically through JEMS 3.',
             },
           ],
         },
         {
           kind: 'p',
           text: {
-            pt: 'Submissões que não incluam um artigo BEM COMO um vídeo de demonstração, que não estejam em conformidade com o formato de envio necessário, que estejam fora do escopo da trilha ou que tenham sido submetidos ou publicados em qualquer outro fórum (conferência ou revista), serão rejeitadas sem revisão e os coordenadores do(s) outro(s) fóruns serão notificados. Todos os outros trabalhos serão revisados por pelo menos três membros do comitê do programa.',
+            pt: 'Submissões que não incluam um artigo BEM COMO um vídeo de demonstração, que não estejam em conformidade com o formato de envio necessário, que estejam fora do escopo da trilha ou que tenham sido submetidos ou publicados em qualquer outro fórum (conferência ou revista), serão rejeitadas sem revisão e os coordenadores do(s) outro(s) fóruns serão notificados. Todos os demais trabalhos serão revisados por pelo menos três membros do comitê do programa.',
             en: 'Submissions that do not include a paper AS WELL AS a demonstration video, that do not comply with the required format, that are out of the track\'s scope, or that have been submitted or published in any other venue (conference or journal) will be rejected without review, and the chairs of the other venue(s) will be notified. All other papers will be reviewed by at least three program committee members.',
           },
         },
       ],
     },
-    SBES_AI_STATEMENT_2027,
+    {
+      title: {
+        pt: 'Sobre o uso de IA (Inteligência Artificial) ou Tecnologias Assistidas por IA em Trabalhos de Pesquisa',
+        en: 'Use of AI (Artificial Intelligence) or AI-Assisted Technologies in Research Papers',
+      },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os artigos **devem** incluir uma seção não numerada intitulada "Declaração de Uso de IA (AI Use Statement)", com uma declaração explícita sobre o uso, ou não, de ferramentas baseadas em Inteligência Artificial (IA), incluindo IA Generativa, durante a condução da pesquisa e a preparação do manuscrito.',
+            en: 'Papers must include an unnumbered section entitled "AI Use Statement," explicitly declaring whether or not Artificial Intelligence (AI)-based tools, including Generative AI, were used during the research process and manuscript preparation.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Quando ferramentas de IA forem utilizadas, os autores deverão informar:',
+            en: 'When AI tools have been used, authors must report:',
+          },
+        },
+        {
+          kind: 'list',
+          items: [
+            {
+              pt: 'As ferramentas, modelos ou serviços utilizados, incluindo suas versões, quando disponíveis;',
+              en: 'The tools, models, or services used, including their versions, when available;',
+            },
+            {
+              pt: 'As finalidades para as quais foram utilizadas;',
+              en: 'The purposes for which they were used;',
+            },
+            {
+              pt: 'As etapas da pesquisa ou da preparação do artigo em que foram empregadas;',
+              en: 'The stages of the research or paper preparation in which they were employed;',
+            },
+            {
+              pt: 'Os procedimentos de verificação e validação dos conteúdos ou resultados gerados, quando aplicáveis.',
+              en: 'The procedures used to verify and validate the generated content or results, when applicable.',
+            },
+          ],
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Quando o uso de IA constituir parte do método de pesquisa, os procedimentos adotados deverão ser detalhados também na seção de metodologia, de modo a permitir a compreensão e a avaliação da investigação.',
+            en: 'When the use of AI is part of the research method, the procedures adopted must also be described in detail in the methodology section, allowing readers to understand and evaluate the research.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os autores são integralmente responsáveis pela originalidade, precisão, integridade e validade científica do conteúdo apresentado, incluindo textos, códigos, dados, resultados, imagens e referências, produzidos com o auxílio de ferramentas de IA.',
+            en: 'Authors are fully responsible for the originality, accuracy, integrity, and scientific validity of the submitted content, including text, code, data, results, images, and references produced with the assistance of AI tools.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Ferramentas de IA não poderão ser identificadas como autoras ou coautoras dos artigos.',
+            en: 'AI tools cannot be identified as authors or co-authors of submitted papers.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Se nenhuma ferramenta de IA foi utilizada na condução da pesquisa ou na preparação do artigo, os autores devem declarar explicitamente essa informação.',
+            en: 'If no AI tools were used during the research process or paper preparation, authors must explicitly state this information.',
+          },
+        },
+      ],
+    },
     {
       title: {
         pt: 'Transparência e Integridade Científica',
         en: 'Transparency and Scientific Integrity',
       },
       blocks: [
-        SBES_TRANSPARENCY_2027.blocks[0],
         {
           kind: 'p',
           text: {
-            pt: 'Os artigos também devem conter uma seção não numerada intitulada "Agradecimentos (Acknowledgments)". Esta seção destina-se ao reconhecimento de contribuições, apoios institucionais e financiamentos recebidos para a realização da pesquisa. Se não houver agradecimentos a serem registrados, essa condição deverá ser explicitamente informada.',
+            pt: 'Os artigos **devem** conter uma seção não numerada intitulada "Cuidados Éticos (Ethical Considerations)". Nesta seção, os autores devem descrever os cuidados éticos adotados durante o planejamento, a condução e a divulgação dos resultados da pesquisa, incluindo, quando aplicável, os procedimentos de consentimento, proteção da privacidade, confidencialidade, proteção de dados e aprovação por um Comitê de Ética em Pesquisa ou instância equivalente. Se esses procedimentos não se aplicarem, essa condição deve ser informada explicitamente.',
+            en: 'Papers must include an unnumbered section entitled "Ethical Considerations." In this section, authors must describe the ethical considerations and procedures adopted during the planning, execution, and reporting of their research, including, when applicable, consent procedures, privacy protection, confidentiality, data protection, and approval by a Research Ethics Committee or an equivalent body. If these procedures do not apply, this must be explicitly stated.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os artigos também **devem** conter uma seção não numerada intitulada "Agradecimentos (Acknowledgments)". Esta seção destina-se ao reconhecimento de contribuições, apoios institucionais e financiamentos recebidos para a realização da pesquisa. Se não houver agradecimentos a serem registrados, essa condição deverá ser explicitamente informada.',
             en: 'Papers must also include an unnumbered section entitled "Acknowledgments." This section is intended to recognize contributions, institutional support, and funding received for conducting the research. If there are no acknowledgments to report, this must be explicitly stated.',
           },
         },
       ],
     },
     {
-      title: { pt: 'Critérios de Avaliação', en: 'Evaluation Criteria' },
+      title: { pt: 'Critérios de avaliação', en: 'Evaluation Criteria' },
       blocks: [
         { kind: 'p', text: { pt: 'Cada submissão será analisada de acordo com os critérios de avaliação abaixo:', en: 'Each submission will be assessed on the following criteria:' } },
         {
@@ -2191,7 +2270,20 @@ const SBES_TOOLS_CALL: SymposiumCall = {
             en: 'Papers outside the scope of the SBES 2027 Tools Track, or that do not comply with the preparation, formatting, and submission instructions established in this Call for Papers, may be desk-rejected without undergoing the review process. This includes the required paper section structure. As described in this call, the SBES 2027 edition requires the inclusion of new sections in addition to those from previous editions: Artifact Availability, Ethical Considerations, and AI Use Statement.',
           },
         },
-        ...sbesDisqualification(SBES_TOOLS).blocks.slice(1),
+        {
+          kind: 'p',
+          text: {
+            pt: 'Se for identificada e reportada, a qualquer tempo, uma submissão simultânea ou publicação prévia em outro fórum (evento ou periódico) de artigo submetido ao SBES, o artigo será rejeitado e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES. Além disso, os organizadores do outro fórum serão informados sobre a ocorrência.',
+            en: 'If a simultaneous submission or prior publication in another venue (conference or journal) of a paper submitted to SBES is identified and reported at any time, the paper will be rejected and the authors may be barred from submitting to future editions of SBES. In addition, the organizers of the other venue will be notified of the occurrence.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Caso sejam observadas evidências de uso de ferramentas de IA generativa na submissão que não esteja em conformidade com as recomendações de uso de IA generativa especificadas nesta chamada, o artigo será rejeitado sem revisão, e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES.',
+            en: 'If evidence is found that generative AI tools were used in the submission in a way that does not comply with the generative AI recommendations specified in this call, the paper will be rejected without review, and the authors may be barred from submitting to future editions of SBES.',
+          },
+        },
       ],
     },
     {
@@ -2212,13 +2304,24 @@ const SBES_TOOLS_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'O SBES 2027 premiará o melhor artigo da Trilha de Ferramentas. O artigo premiado será anunciado durante a abertura do CBSoft 2027.',
+            pt: 'O SBES 2027 premiará o melhor artigo da Trilha de Ferramentas. O artigo premiado será anunciado na abertura do CBSoft 2027.',
             en: 'SBES 2027 will award the best paper of the Tools Track. The awarded paper will be announced at the CBSoft 2027 opening.',
           },
         },
       ],
     },
-    sbesReviewerAward(SBES_TOOLS),
+    {
+      title: { pt: 'Prêmio Revisor de Destaque', en: 'Distinguished Reviewer Award' },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'A Trilha de Ferramentas do SBES reconhece a generosidade dos membros do Comitê de Programa que dedicam tempo e esforço para revisar os trabalhos submetidos. Um certificado de Revisor de Destaque será concedido aos revisores que se destacarem em relação aos seus pares em pontualidade, aderência aos critérios de revisão da trilha, qualidade técnica das revisões e participação ativa nas discussões do Comitê de Programa.',
+            en: "The SBES Tools Track recognizes the generosity of the Program Committee members who devote time and effort to reviewing the submitted papers. A Distinguished Reviewer certificate will be awarded to reviewers who stand out from their peers in punctuality, adherence of their reviews to the track's review criteria, technical quality of their reviews, and active participation in the Program Committee discussions.",
+          },
+        },
+      ],
+    },
   ],
   milestones: [
     { label: { pt: 'Registro do artigo (submissão do resumo)', en: 'Paper registration (abstract submission)' }, date: '2027-05-03', hard: true },
