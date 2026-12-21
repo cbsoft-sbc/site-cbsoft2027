@@ -143,6 +143,16 @@ describe('SymposiumCallPage', () => {
     expect(container.textContent).not.toMatch(/São Paulo|SBES 2025|Thelma|Cleidson/);
   });
 
+  it('shows the SBES IIER Track call in English from the official document', async () => {
+    await act(async () => { await i18n.changeLanguage('en'); });
+    const { container } = renderPage('sbes', 'ideas');
+    expect(container.textContent).toContain('Insightful Ideas and Emerging Results (IIER) Track');
+    expect(screen.getByRole('heading', { level: 2, name: 'Types of Papers' })).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 2, name: 'Paper Disqualification' })).toBeTruthy();
+    expect(screen.queryByRole('heading', { level: 2, name: 'Kinds of Papers' })).toBeNull();
+    expect(container.textContent).not.toContain('NIER');
+  });
+
   it('shows the SBES Tools Track call without the anonymous option', () => {
     const call = SBES_TRACK_CALLS.tools!;
     const { container } = renderPage('sbes', 'tools');

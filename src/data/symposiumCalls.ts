@@ -1734,28 +1734,28 @@ const SBES_EDUCATION_CALL: SymposiumCall = {
   committees: [{ members: PENDING_COMMITTEE }],
 };
 
-/** SBES 2027 New Ideas and Emerging Results Track (IIER). */
+/** SBES 2027 Insightful Ideas and Emerging Results Track (IIER). */
 const SBES_IDEAS_CALL: SymposiumCall = {
   intro: [
     {
       pt: 'O objetivo da trilha de Ideias Inovadoras e Resultados Emergentes (IIER) do Simpósio Brasileiro de Engenharia de Software (SBES) é oferecer aos pesquisadores e profissionais um fórum para apresentação e discussão de ideias inovadoras e promissoras em estágios iniciais da pesquisa. Assim, os trabalhos submetidos não requerem uma forte avaliação experimental, mas resultados preliminares que forneçam indícios iniciais que demonstrem a viabilidade das novas ideias sendo propostas. O objetivo final é a apresentação de resultados, técnicas e perspectivas de pesquisas pioneiras que desafiam o status quo da disciplina de Engenharia de Software. Portanto, esta trilha acolhe dois tipos de trabalhos, a saber:',
-      en: 'The goal of the New Ideas and Emerging Results (NIER) track of the Brazilian Symposium on Software Engineering (SBES) is to offer researchers and practitioners a forum to present and discuss innovative and promising ideas at early stages of research. Submitted papers therefore do not require a strong experimental evaluation, but preliminary results that provide initial evidence of the feasibility of the new ideas being proposed. The ultimate goal is to present pioneering research results, techniques, and perspectives that challenge the status quo of the Software Engineering discipline. This track therefore welcomes two kinds of papers:',
+      en: 'The goal of the Insightful Ideas and Emerging Results (IIER) Track of the Brazilian Symposium on Software Engineering (SBES) is to provide researchers and practitioners with a forum for presenting and discussing innovative and promising ideas in the early stages of research. As such, these ideas do not require a strong empirical evaluation, but rather preliminary results providing initial support for the feasibility of proposed new ideas. The ultimate goal is to offer exposure of ground-breaking early research results, techniques and perspectives that challenge the status quo of the Software Engineering discipline. Therefore, this track welcomes two types of papers:',
     },
   ],
   sections: [
     {
-      title: { pt: 'Tipos de Trabalhos', en: 'Kinds of Papers' },
+      title: { pt: 'Tipos de Trabalhos', en: 'Types of Papers' },
       blocks: [
         {
           kind: 'list',
           items: [
             {
               pt: '**Ideias voltadas para o futuro:** Novas direções ou técnicas promissoras que podem ainda não terem sido apoiadas por resultados experimentais sólidos, mas que são apoiadas por intuições científicas fortes e bem fundamentadas, bem como planos concretos para o futuro; e',
-              en: '**Forward-looking ideas:** New directions or promising techniques that may not yet be backed by solid experimental results, but are supported by strong, well-founded scientific intuition and concrete plans for the future; and',
+              en: '**Forward-looking ideas:** Exciting new directions or techniques that may have yet to be supported by solid experimental results, but are nonetheless supported by strong and well-argued scientific intuitions as well as concrete plans going forward; and',
             },
             {
               pt: '**Reflexões provocativas:** resultados ousados e inesperados bem como reflexões que podem nos ajudar a olhar para as atuais direções de pesquisa sob uma nova perspectiva, atentando para novas direções para pesquisas futuras.',
-              en: '**Thought-provoking reflections:** bold and unexpected results and reflections that can help us look at current research directions from a new perspective, pointing to new directions for future research.',
+              en: '**Thought-provoking reflections:** Bold and unexpected results as well as reflections that can help us look at current research directions under a new perspective, calling for new directions for future research.',
             },
           ],
         },
@@ -1763,7 +1763,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'Esta trilha é organizada desde o SBES 2015 e os anais anteriores estão disponíveis nas bibliotecas digitais do IEEE (2015), ACM (2016 a 2023) e SOL (2024 e 2026).',
-            en: 'This track has been held since SBES 2015, and previous proceedings are available in the IEEE (2015), ACM (2016 to 2023), and SOL (2024 and 2026) digital libraries.',
+            en: 'This track has been organized since SBES 2015 and the previous proceedings are available at IEEE (2015), ACM (2016 to 2023) and SOL (2024 and 2026) digital libraries.',
           },
         },
       ],
@@ -1791,7 +1791,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
             { pt: 'Engenharia de Requisitos', en: 'Requirements Engineering' },
             { pt: 'Engenharia de Software Baseada em Busca', en: 'Search-Based Software Engineering' },
             { pt: 'Engenharia de Software Contínua', en: 'Continuous Software Engineering' },
-            { pt: 'Engenharia de Software Experimental', en: 'Empirical Software Engineering' },
+            { pt: 'Engenharia de Software Experimental', en: 'Experimental Software Engineering' },
             { pt: 'Engenharia de Software e Ciência de Dados', en: 'Software Engineering and Data Science' },
             { pt: 'Engenharia de Software para Computação em Nuvem', en: 'Software Engineering for Cloud Computing' },
             { pt: 'Engenharia de Software para Inteligência Artificial', en: 'Software Engineering for Artificial Intelligence' },
@@ -1805,15 +1805,15 @@ const SBES_IDEAS_CALL: SymposiumCall = {
             { pt: 'Inteligência Artificial para Engenharia de Software', en: 'Artificial Intelligence for Software Engineering' },
             { pt: 'Manutenção, Reengenharia e Evolução de Software', en: 'Software Maintenance, Reengineering, and Evolution' },
             { pt: 'Mineração de Repositórios de Software', en: 'Mining Software Repositories' },
-            { pt: 'Orientação a Serviços e Microsserviços', en: 'Service-Oriented Computing and Microservices' },
+            { pt: 'Orientação a Serviços e Microsserviços', en: 'Service Orientation and Microservices' },
             { pt: 'Processos de Software (incluindo Ágil)', en: 'Software Processes (including Agile)' },
             { pt: 'Qualidade de Software (incluindo Privacidade e Segurança em Sistemas de Software)', en: 'Software Quality (including Privacy and Security in Software Systems)' },
             { pt: 'Reutilização de Software', en: 'Software Reuse' },
-            { pt: 'Sistemas-de-Sistemas', en: 'Systems-of-Systems' },
-            { pt: 'Startups e Economia do Software', en: 'Startups and Software Economy' },
+            { pt: 'Sistemas-de-Sistemas', en: 'Systems of Systems' },
+            { pt: 'Startups e Economia do Software', en: 'Startups and Software Economics' },
             { pt: 'Sustentabilidade de Software', en: 'Software Sustainability' },
             { pt: 'Teste de Software', en: 'Software Testing' },
-            { pt: 'Validação e Verificação de Software', en: 'Software Verification and Validation' },
+            { pt: 'Validação e Verificação de Software', en: 'Software Validation and Verification' },
             { pt: 'Variabilidade e Linhas de Produto de Software', en: 'Variability and Software Product Lines' },
             { pt: 'Visualização de Software', en: 'Software Visualization' },
           ],
@@ -1827,17 +1827,17 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'Esta trilha busca contribuições de ponta e disruptivas. Uma submissão para a Trilha de Ideias Inovadoras e Resultados Emergentes do SBES não deve ser encarada como um artigo que seria enviado à Trilha de Pesquisa do SBES, sem uma avaliação forte. Este não é o foco desta trilha! Os trabalhos submetidos a esta trilha serão avaliados de acordo com os seguintes critérios de qualidade, dando especial ênfase à originalidade da contribuição:',
-            en: 'This track seeks cutting-edge, disruptive contributions. A submission to the SBES New Ideas and Emerging Results Track should not be seen as a paper that would go to the SBES Research Track without a strong evaluation. That is not the focus of this track! Papers submitted to this track will be evaluated according to the following quality criteria, with special emphasis on the originality of the contribution:',
+            en: 'This track seeks cutting-edge and disruptive contributions. A submission to the SBES Innovative Ideas and Emerging Results Track should not be regarded as a paper that would otherwise be submitted to the SBES Research Track but lacks a strong evaluation. This is not the focus of this track! Papers submitted to this track will be evaluated according to the following quality criteria, with particular emphasis on the originality of the contribution:',
           },
         },
         {
           kind: 'list',
           items: [
-            { pt: '**Originalidade:** Novidade e inovação do artigo em relação ao estado da arte, incluindo abordagens, soluções, formulações de problemas, métodos de pesquisa, teorias ou avaliações propostas;', en: '**Originality:** Novelty and innovativeness of the paper with respect to the state of the art, including proposed approaches, solutions, problem formulations, research methods, theories, or evaluations;' },
-            { pt: '**Relevância:** Importância das contribuições do artigo para o campo da Engenharia de Software;', en: "**Relevance:** Significance of the paper's contributions to the field of Software Engineering;" },
+            { pt: '**Originalidade:** Novidade e inovação do artigo em relação ao estado da arte, incluindo abordagens, soluções, formulações de problemas, métodos de pesquisa, teorias ou avaliações propostas;', en: '**Originality:** Novelty and innovation of the paper in relation to the state of the art, including proposed approaches, solutions, problem formulations, research methods, theories, or evaluations;' },
+            { pt: '**Relevância:** Importância das contribuições do artigo para o campo da Engenharia de Software;', en: "**Relevance:** Importance of the paper's contributions to the field of Software Engineering;" },
             { pt: '**Rigor:** Solidez, clareza e profundidade de uma contribuição técnica ou teórica, assim como o nível de detalhamento e completude do método e da avaliação;', en: '**Rigor:** Soundness, clarity, and depth of a technical or theoretical contribution, as well as the level of detail and completeness of the method and evaluation;' },
-            { pt: '**Verificabilidade e Transparência:** Grau em que o artigo disponibiliza informações suficientes para avaliar e reproduzir os métodos, dados, análises e resultados apresentados, incluindo a adequação e completude de artefatos de pesquisa, quando fornecidos; e', en: '**Verifiability and Transparency:** The extent to which the paper provides sufficient information to assess and reproduce its methods, data, analyses, and results, including the adequacy and completeness of research artifacts, when provided; and' },
-            { pt: '**Apresentação:** Qualidade da escrita do artigo, incluindo descrições claras, adequação gramatical, ausência de ambiguidades, legibilidade de figuras e tabelas e conformidade com as instruções de formatação.', en: "**Presentation:** Quality of the paper's writing, including clear descriptions, grammatical correctness, absence of ambiguity, readability of figures and tables, and compliance with formatting instructions." },
+            { pt: '**Verificabilidade e Transparência:** Grau em que o artigo disponibiliza informações suficientes para avaliar e reproduzir os métodos, dados, análises e resultados apresentados, incluindo a adequação e completude de artefatos de pesquisa, quando fornecidos; e', en: '**Verifiability and Transparency:** Extent to which the paper provides sufficient information to assess and reproduce the presented methods, data, analyses, and results, including the adequacy and completeness of research artifacts, when provided; and' },
+            { pt: '**Apresentação:** Qualidade da escrita do artigo, incluindo descrições claras, adequação gramatical, ausência de ambiguidades, legibilidade de figuras e tabelas e conformidade com as instruções de formatação.', en: "**Presentation:** Quality of the paper's writing, including clear descriptions, grammatical correctness, absence of ambiguities, readability of figures and tables, and compliance with formatting instructions." },
           ],
         },
       ],
@@ -1849,14 +1849,14 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'O SBES 2027 incentiva autores a adotarem princípios e práticas de Ciência Aberta, buscando promover a transparência, a replicabilidade e a reprodutibilidade na pesquisa. Encorajamos todas as pessoas autoras a divulgarem dados/artefatos (anonimizados e curados) para aumentar a reprodutibilidade e replicabilidade. Reconhecemos que a reprodutibilidade ou replicabilidade não é um objetivo em pesquisas qualitativas e que, assim como em estudos industriais, estudos qualitativos frequentemente enfrentam desafios ao compartilhar dados de pesquisa.',
-            en: 'SBES 2027 encourages authors to adopt Open Science principles and practices, promoting transparency, replicability, and reproducibility in research. We encourage all authors to disclose anonymized and curated data/artifacts to increase reproducibility and replicability. We recognize that reproducibility or replicability is not a goal of qualitative research and that, as with industrial studies, qualitative studies often face challenges in sharing research data.',
+            en: 'SBES 2027 encourages authors to adopt Open Science principles and practices, seeking to promote transparency, replicability, and reproducibility in research. We encourage all contributing authors to disclose data/artifacts (anonymized and curated) to increase reproducibility and replicability. We recognize that reproducibility or replicability is not a goal in qualitative research and that, as in industrial studies, qualitative studies often face challenges when sharing research data.',
           },
         },
         {
           kind: 'p',
           text: {
             pt: 'Nesse contexto, seguindo eventos internacionais da área, na submissão à Trilha de Ideias Inovadoras e Resultados Emergentes, autores de artigos que envolvam estudos devem criar uma seção não-numerada intitulada "Disponibilidade de Artefatos" após a seção de "Conclusão" e:',
-            en: 'In this context, following international events in the field, authors of New Ideas and Emerging Results Track papers that involve studies must add an unnumbered section titled "Artifact Availability" after the "Conclusion" section and:',
+            en: 'In this context, following international events in the area, when submitting to the Insightful Ideas and Emerging Results Track, authors of papers involving studies must create an unnumbered section entitled "Artifacts Availability" after the "Conclusion" section and:',
           },
         },
         {
@@ -1864,15 +1864,15 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           items: [
             {
               pt: 'disponibilizem seu artefato ao comitê de programa (via upload de material suplementar ou um link para um repositório anônimo) e forneçam instruções sobre como acessar esses dados no artigo;',
-              en: 'Make their artifact available to the Program Committee (by uploading supplementary material or linking to an anonymous repository) and explain in the paper how to access these data;',
+              en: 'make your artifact available to the program committee (via upload of supplementary material or a link to an anonymous repository) and provide instructions on how to access this data in that section of the paper;',
             },
             {
               pt: 'incluam no artigo uma declaração explícita sobre por que isso não é possível ou desejável; ou',
-              en: 'Include in the paper an explicit statement explaining why this is not possible or desirable; or',
+              en: 'include in the paper an explicit statement about why this is not possible or desirable; or',
             },
             {
               pt: 'indiquem por que não pretendem tornar seus dados ou materiais de estudo publicamente disponíveis após a aceitação, se for o caso. O entendimento padrão é que os dados e/ou outros artefatos estarão publicamente disponíveis após a aceitação de um artigo.',
-              en: 'State why they do not intend to make their data or study materials publicly available after acceptance, if that is the case. The default expectation is that data and/or other artifacts will be publicly available once a paper is accepted.',
+              en: 'indicate why you do not intend to make the data or study materials publicly available upon acceptance, if applicable. The standard understanding is that data and/or other artifacts will be publicly available upon acceptance of an article.',
             },
           ],
         },
@@ -1880,7 +1880,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: `O documento "[SBES 2027 - Políticas de Ciência Aberta](${SBES_OPEN_SCIENCE_URL})" apresenta princípios e práticas de Ciência Aberta para apoiar os autores da Trilha de Ideias Inovadoras e Resultados Emergentes do SBES. Durante a preparação do artigo, dúvidas podem ser encaminhadas para os Coordenadores de Ciência Aberta do SBES 2027, sem incorrer em quebra de anonimização do artigo.`,
-            en: `The document "[SBES 2027 – Open Science Policies](${SBES_OPEN_SCIENCE_URL})" presents Open Science principles and practices to support authors of the SBES New Ideas and Emerging Results Track. During paper preparation, questions may be directed to the SBES 2027 Open Science Chairs without compromising the paper's anonymity.`,
+            en: `The document "[SBES 2027 - Open Science Policies](${SBES_OPEN_SCIENCE_URL})" presents Open Science principles and practices to support authors of the SBES Innovative Ideas and Emerging Results Track. During paper preparation, questions may be addressed to the SBES 2027 Open Science Chairs without compromising the anonymity of the submission.`,
           },
         },
       ],
@@ -1892,7 +1892,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'Os autores devem enviar trabalhos originais que não tenham sido publicados em outro lugar, nem que estejam sob revisão. Os artigos para a Trilha de Ideias Inovadoras e Resultados Emergentes do SBES 2027 podem ser escritos em português ou inglês, sendo que artigos em inglês proporcionam maior visibilidade internacional.',
-            en: 'Authors must submit original work that has not been published elsewhere and is not currently under review. Papers for the SBES 2027 New Ideas and Emerging Results Track may be written in Portuguese or English; papers written in English offer greater international visibility.',
+            en: 'Authors must submit original work that has neither been published elsewhere nor is currently under review. Papers submitted to the SBES 2027 Innovative Ideas and Emerging Results Track may be written in Portuguese or English, with papers written in English providing greater international visibility.',
           },
         },
         ...SBES_TEMPLATE_BLOCKS,
@@ -1900,7 +1900,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'Os artigos deverão conter, no máximo, 6 páginas destinadas ao conteúdo científico, incluindo textos, figuras, tabelas e apêndices, sendo permitidas até 2 páginas adicionais destinadas exclusivamente às seções de Disponibilidade de Artefatos, Cuidados Éticos, Declaração de Uso de IA, Agradecimentos e Referências. As primeiras três seções adicionais devem ser localizadas, nesta ordem, imediatamente antes da seção de Referências. O artigo completo não deverá exceder 8 páginas.',
-            en: 'Papers must contain a maximum of 6 pages dedicated to scientific content, including text, figures, tables, and appendices. Up to 2 additional pages are allowed exclusively for the Artifact Availability, Ethical Considerations, AI Use Statement, Acknowledgments, and References sections. The first three additional sections must appear, in this order, immediately before the References section. The complete paper must not exceed 8 pages.',
+            en: 'Papers must contain a maximum of 6 pages of scientific content, including text, figures, tables, and appendices, with up to 2 additional pages permitted exclusively for the Artifact Availability, Ethical Considerations, AI Use Statement, Acknowledgments, and References sections. The first three additional sections must appear, in this order, immediately before the References section. The full paper must not exceed 8 pages.',
           },
         },
         {
@@ -1913,15 +1913,15 @@ const SBES_IDEAS_CALL: SymposiumCall = {
         {
           kind: 'list',
           items: [
-            { pt: '**Registro do artigo:** Deve-se informar o título, autores, resumo, tópicos de interesse e idioma do artigo; e', en: '**Paper registration:** Provide the title, authors, abstract, topics of interest, and language of the paper; and' },
-            { pt: '**Submissão do artigo completo:** Deve-se submeter o arquivo em formato PDF contendo o artigo.', en: '**Full paper submission:** Submit the PDF file containing the paper.' },
+            { pt: '**Registro do artigo:** Deve-se informar o título, autores, resumo, tópicos de interesse e idioma do artigo; e', en: '**Paper registration:** The title, authors, abstract, topics of interest, and language of the paper must be provided; and' },
+            { pt: '**Submissão do artigo completo:** Deve-se submeter o arquivo em formato PDF contendo o artigo.', en: '**Full paper submission:** A PDF file containing the paper must be submitted.' },
           ],
         },
         {
           kind: 'p',
           text: {
             pt: 'A publicação de artigos aceitos na Trilha de Ideias Inovadoras e Resultados Emergentes requer a inscrição de pelo menos um de seus autores no CBSoft 2027 (segundo as regras de inscrição estabelecidas pela organização local do evento), bem como a apresentação do artigo presencialmente durante o SBES 2027. Os artigos que não forem apresentados não serão incluídos nos anais do SBES 2027.',
-            en: 'Publication of accepted papers in the New Ideas and Emerging Results Track requires at least one author to register for CBSoft 2027 (according to the registration rules established by the local event organizers) and to present the paper in person during SBES 2027. Papers that are not presented will not be included in the SBES 2027 proceedings.',
+            en: 'Publication of papers accepted in the Innovative Ideas and Emerging Results Track requires at least one author to register for CBSoft 2027 (according to the registration rules established by the local conference organizers), as well as to present the paper in person during SBES 2027. Papers that are not presented will not be included in the SBES 2027 proceedings.',
           },
         },
       ],
@@ -1933,7 +1933,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'A Trilha de Ideias Inovadoras e Resultados Emergentes do SBES 2027 seguirá um processo de revisão duplo-anônimo. Todos os trabalhos submetidos devem ocultar a identidade dos autores. Ambos os nomes dos autores e afiliações devem ser omitidos. Além disso, as seguintes regras devem ser abordadas:',
-            en: "The SBES 2027 New Ideas and Emerging Results Track will follow a double-anonymous review process. All submitted papers must hide the authors' identities; both the authors' names and affiliations must be omitted. In addition, the following rules must be followed:",
+            en: 'The SBES 2027 Insightful Ideas and Emerging Results Track will follow a double-anonymous review process. All submitted papers should conceal the identity of the authors. Both author names and affiliations must be omitted. In addition, the following rules should be addressed:',
           },
         },
         {
@@ -1941,19 +1941,19 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           items: [
             {
               pt: 'As citações a trabalhos relacionados dos próprios autores devem ser escritas em terceira pessoa. Por exemplo, deve-se escrever "o trabalho anterior de Silva et al." em oposição ao "em nosso trabalho anterior". Deve-se também evitar a ocorrência de termos que possam identificar os autores, por exemplo, "nós", "nosso", "financiamento", "Universidade", "GitHub" etc;',
-              en: 'Citations of the authors\' own related work must be written in the third person. For example, write "the previous work by Silva et al." rather than "in our previous work". Terms that could identify the authors must also be avoided, e.g. "we", "our", "funding", "University", "GitHub", etc.;',
+              en: 'Citations to own related work must be written in the third person. For example, one must write "the previous work of Silva et al." as opposed to "our previous work." As a heuristic, occurrences of "we", "our", "ours", "github", "funding", "university" etc. should be looked at in the paper and removed prior to submitting;',
             },
             {
               pt: 'O artigo submetido não deve mencionar artefatos em repositórios ou websites que possibilitem a identificação dos autores. A disponibilização de artefatos da pesquisa deve ser feita de forma anônima. Para anonimizar repositórios hospedados na plataforma GitHub, sugere-se o uso do serviço [Anonymous GitHub](https://anonymous.4open.science/);',
-              en: 'The submitted paper must not mention artifacts in repositories or websites that allow the authors to be identified. Research artifacts must be shared anonymously. To anonymize repositories hosted on GitHub, we suggest the [Anonymous GitHub](https://anonymous.4open.science/) service;',
+              en: 'In the submitted paper, any artifact in a repository or website that allows identifying the authorship should not be mentioned. If any artifact needs to be made available, it should be anonymized in the repository/website. A suggestion for anonymizing repositories is using [https://anonymous.4open.science](https://anonymous.4open.science/);',
             },
             {
               pt: 'Os revisores não serão encorajados a procurar referências que identifiquem os autores em outras fontes. Buscas em bibliotecas digitais ou artefatos existentes não invalidam as regras de duplo-anônimo; e',
-              en: 'Reviewers will not be encouraged to look for references that identify the authors in other sources. Searches in digital libraries or existing artifacts do not invalidate the double-anonymous rules; and',
+              en: 'Reviewers will not be encouraged to look for references that identify the authors in other sources. Searches in digital libraries or existing artifacts do not break the double-anonymous policy; and',
             },
             {
               pt: 'Se o artigo submetido apresentar uma evolução de um trabalho anterior, deve-se anonimizar a referência a esse trabalho. Por exemplo, "baseado no trabalho de Silva et al." deve ser substituído por "baseado em um trabalho anterior [Ref]" e a referência não deve ser apresentada na íntegra no final do artigo. Por favor, indique a referência como "[Ref] referência omitida devido à revisão anônima." na seção de referências bibliográficas.',
-              en: 'If the submitted paper extends previous work, the reference to that work must be anonymized. For example, "based on the work of Silva et al." must be replaced by "based on previous work [Ref]", and the full reference must not appear at the end of the paper. Please list it as "[Ref] reference omitted for anonymous review." in the bibliography.',
+              en: 'If the submitted paper is a follow up of a previous work, the reference may be anonymized in the submitted paper. For example, "the previous work of Silva et al." should be adapted to "based on the previous work [X]" and the reference at the end of the paper should not be presented in full. Please, indicate as "[X] Anonymous authors. Not presented due to double-anonymous review."',
             },
           ],
         },
@@ -1961,42 +1961,131 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'Em caso de aceitação do artigo, as informações omitidas devem ser incluídas na versão final.',
-            en: 'If the paper is accepted, the omitted information must be included in the final version.',
+            en: 'After the paper acceptance, all the paper information (without anonymization) must be included in the camera-ready version.',
           },
         },
         {
           kind: 'p',
           text: {
             pt: 'Dúvidas sobre a preparação de artigos segundo as regras de anonimização do SBES podem ser enviadas para os Coordenadores do Comitê de Programa.',
-            en: 'Questions about preparing papers under the SBES anonymization rules can be sent to the Program Committee Chairs.',
+            en: 'Any questions about the preparation of the paper following the double-anonymous rules can be sent to the PC Chairs.',
           },
         },
       ],
     },
-    SBES_AI_STATEMENT_2027,
-    SBES_TRANSPARENCY_2027,
     {
-      title: { pt: 'Desclassificação de Artigos', en: 'Desk Rejection' },
+      ...SBES_AI_STATEMENT_2027,
+      title: {
+        pt: 'Sobre o uso de IA (Inteligência Artificial) ou Tecnologias Assistidas por IA em Trabalhos de Pesquisa',
+        en: 'On the Use of AI (Artificial Intelligence) or AI-Assisted Technologies in Research Papers',
+      },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[0].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[0].text.pt : '',
+            en: 'Papers must include an unnumbered section entitled "AI Use Statement," which must explicitly declare whether or not Artificial Intelligence (AI) tools, including Generative AI, were used during the conduct of the research and the preparation of the manuscript.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[1].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[1].text.pt : '',
+            en: 'When AI tools are used, authors must report:',
+          },
+        },
+        {
+          kind: 'list',
+          items: [
+            {
+              pt: 'As ferramentas, modelos ou serviços utilizados, incluindo suas versões, quando disponíveis;',
+              en: 'The tools, models, or services used, including their versions, when available;',
+            },
+            {
+              pt: 'As finalidades para as quais foram utilizados;',
+              en: 'The purposes for which they were used;',
+            },
+            {
+              pt: 'As etapas da pesquisa ou da preparação do artigo em que foram empregadas;',
+              en: 'The stages of the research or manuscript preparation in which they were employed;',
+            },
+            {
+              pt: 'Os procedimentos de verificação e validação dos conteúdos ou resultados gerados, quando aplicáveis.',
+              en: 'The procedures adopted to verify and validate the generated content or results, when applicable.',
+            },
+          ],
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[3].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[3].text.pt : '',
+            en: 'When the use of AI constitutes part of the research method, the procedures adopted must also be detailed in the methodology section to enable the understanding and evaluation of the research.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[4].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[4].text.pt : '',
+            en: 'Authors are fully responsible for the originality, accuracy, integrity, and scientific validity of the presented content, including text, code, data, results, images, and references produced with the assistance of AI tools.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[5].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[5].text.pt : '',
+            en: 'AI tools must not be identified as authors or co-authors of papers.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_AI_STATEMENT_2027.blocks[6].kind === 'p' ? SBES_AI_STATEMENT_2027.blocks[6].text.pt : '',
+            en: 'If no AI tools were used during the conduct of the research or the preparation of the manuscript, this information must be explicitly declared.',
+          },
+        },
+      ],
+    },
+    {
+      ...SBES_TRANSPARENCY_2027,
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_TRANSPARENCY_2027.blocks[0].kind === 'p' ? SBES_TRANSPARENCY_2027.blocks[0].text.pt : '',
+            en: 'Papers must include an unnumbered section entitled "Ethical Considerations." In this section, authors must describe the ethical safeguards adopted during the planning and conduct of the research and the dissemination of its results, including, when applicable, consent procedures, privacy protection, confidentiality, data protection, and approval by a Research Ethics Committee or equivalent body. If these procedures are not applicable, this must be explicitly stated.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: SBES_TRANSPARENCY_2027.blocks[1].kind === 'p' ? SBES_TRANSPARENCY_2027.blocks[1].text.pt : '',
+            en: 'Papers must also include an unnumbered section entitled "Acknowledgments." This section is intended to acknowledge contributions, institutional support, and funding received to conduct the research. If there are no acknowledgments to be reported, this must be explicitly stated. Information that could compromise the authors\' anonymity must be omitted during the review process and reinstated in the camera-ready version of accepted papers. When necessary, a statement indicating that the acknowledgments have been omitted to preserve anonymity may be included.',
+          },
+        },
+      ],
+    },
+    {
+      title: { pt: 'Desclassificação de Artigos', en: 'Paper Disqualification' },
       blocks: [
         {
           kind: 'p',
           text: {
             pt: 'Artigos fora do escopo da Trilha de Ideias Inovadoras e Resultados Emergentes do SBES 2027, ou que não estiverem em conformidade com as instruções de preparação, formatação, anonimização e submissão aplicáveis à respectiva trilha, estabelecidas nesta chamada de trabalhos podem ser desclassificados e rejeitados sem passar pelo processo de revisão. Isso inclui a estrutura de seções obrigatórias do artigo. Nesta edição, serão introduzidas duas novas seções relacionadas à transparência e à integridade científica: Cuidados Éticos e Declaração de Uso de IA. Essas seções complementam aquelas já adotadas nas edições anteriores: Disponibilidade de Artefatos, Agradecimentos e Referências.',
-            en: 'Papers that fall outside the scope of the SBES 2027 New Ideas and Emerging Results Track or fail to comply with the applicable preparation, formatting, anonymization, and submission guidelines established in this Call for Papers may be desk-rejected without undergoing the review process. This includes non-compliance with the required paper section structure. In this edition, two new sections related to transparency and scientific integrity will be introduced: Ethical Considerations and AI Use Statement. These sections complement those already required in previous editions: Artifact Availability, Acknowledgments, and References.',
+            en: 'Papers that fall outside the scope of the SBES 2027 Innovative Ideas and Emerging Results Track or fail to comply with the paper preparation, formatting, anonymization, and submission instructions applicable to the respective track, as established in this Call for Papers, may be disqualified and rejected without undergoing the review process. This includes compliance with the mandatory paper section structure. In this edition, two new sections related to transparency and scientific integrity will be introduced: Ethical Considerations and AI Use Statement. These sections complement those already adopted in previous editions: Artifact Availability, Acknowledgments, and References.',
           },
         },
         {
           kind: 'p',
           text: {
             pt: 'Se uma submissão simultânea ou publicação prévia em outro fórum (evento ou periódico) de artigo submetido ao SBES for identificada e reportada a qualquer tempo, o artigo será rejeitado e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES. Além disso, os organizadores do outro fórum serão comunicados sobre a ocorrência.',
-            en: 'If simultaneous submission to, or prior publication in, another venue (conference or journal) of a paper submitted to SBES is identified and reported at any time, the paper will be rejected, and its authors may be barred from submitting papers to future editions of SBES. In addition, the organizers of the other venue will be notified of the occurrence.',
+            en: 'If a simultaneous submission or prior publication in another venue (conference or journal) of a paper submitted to SBES is identified and reported at any time, the paper will be rejected, and the authors may be prohibited from submitting papers to future editions of SBES. In addition, the organizers of the other venue will be notified of the occurrence.',
           },
         },
         {
           kind: 'p',
           text: {
             pt: 'Caso sejam observadas evidências da utilização de ferramentas de IA generativa na submissão que não sigam as recomendações para o uso de IA generativa desta chamada, o artigo será rejeitado sem revisão e os autores poderão ficar impedidos de submeter artigos nas próximas edições do SBES.',
-            en: 'If evidence is found that Generative AI tools were used in a submitted paper in a manner that does not comply with the recommendations for Generative AI use specified in this Call for Papers, the paper will be rejected without review, and its authors may be barred from submitting papers to future editions of SBES.',
+            en: 'If evidence is found that generative AI tools were used in a submission in a manner that does not comply with the recommendations for the use of generative AI established in this Call for Papers, the paper will be rejected without review, and the authors may be prohibited from submitting papers to future editions of SBES.',
           },
         },
       ],
@@ -2008,7 +2097,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'O SBES 2027 premiará os melhores artigos da Trilha de Ideias Inovadoras e Resultados Emergentes. Os premiados serão anunciados durante a abertura do CBSoft 2027, e os autores serão convidados a submeter uma versão estendida, em inglês, ao Journal of Software Engineering Research and Development (JSERD).',
-            en: 'SBES 2027 will recognize the best papers in the New Ideas and Emerging Results Track. The award recipients will be announced during the CBSoft 2027 opening ceremony, and the authors will be invited to submit an extended version, in English, to the Journal of Software Engineering Research and Development (JSERD).',
+            en: 'SBES 2027 will recognize the best papers in the Innovative Ideas and Emerging Results Track. The award winners will be announced during the opening ceremony of CBSoft 2027, and the authors will be invited to submit an extended version of their papers, in English, to the Journal of Software Engineering Research and Development (JSERD).',
           },
         },
       ],
@@ -2020,7 +2109,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'A Trilha de Ideias Inovadoras e Resultados Emergentes reconhece a generosidade dos membros do Comitê de Programa que dedicam tempo e esforço para revisar os trabalhos submetidos. Um certificado de Revisor Destaque vai ser concedido aos revisores que submeterem revisões no prazo, com qualidade técnica, atendendo os critérios de avaliação da trilha, e que participem ativamente nas discussões que envolvem o Comitê de Programa.',
-            en: "The New Ideas and Emerging Results Track recognizes the generosity of the Program Committee members who devote time and effort to reviewing the submitted papers. A Distinguished Reviewer certificate will be awarded to reviewers who submit timely, technically sound reviews that follow the track's evaluation criteria, and who take an active part in the Program Committee discussions.",
+            en: "The Innovative Ideas and Emerging Results Track recognizes the generosity of Program Committee members who dedicate their time and effort to reviewing submitted papers. A Distinguished Reviewer certificate will be awarded to reviewers who submit technically sound reviews on time, comply with the track's evaluation criteria, and actively participate in Program Committee discussions.",
           },
         },
       ],
@@ -2032,7 +2121,7 @@ const SBES_IDEAS_CALL: SymposiumCall = {
           kind: 'p',
           text: {
             pt: 'A publicação do trabalho implica em pelo menos um autor se inscrever e participar PRESENCIALMENTE do SBES 2027 em Belo Horizonte para apresentar o artigo. A apresentação do artigo é obrigatória para todos os artigos aceitos. O formato e o horário das apresentações serão anunciados posteriormente.',
-            en: 'Publication requires at least one author to register for and attend SBES 2027 IN PERSON in Belo Horizonte to present the paper. Presentation is mandatory for all accepted papers. The format and schedule of the presentations will be announced later.',
+            en: 'Publication of a paper requires at least one author to register and attend SBES 2027 IN PERSON in Belo Horizonte to present the paper. Paper presentation is mandatory for all accepted papers. The format and schedule of the presentations will be announced at a later date.',
           },
         },
       ],
