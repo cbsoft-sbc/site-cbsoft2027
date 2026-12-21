@@ -42,8 +42,8 @@ describe('WorkshopsCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: title })).toBeTruthy();
     }
     const organization = within(screen.getByRole('complementary', { name: call.organizationTitle }));
-    expect(organization.getByText('Guilherme Avelino')).toBeTruthy();
-    expect(organization.getByText(/UFPI/)).toBeTruthy();
+    expect(organization.getByText(strings.committee.tbc)).toBeTruthy();
+    expect(organization.queryByText('Guilherme Avelino')).toBeNull();
     expect(organization.queryByRole('link')).toBeNull();
   });
 });

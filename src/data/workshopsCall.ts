@@ -27,7 +27,7 @@ export interface WorkshopChair {
   email: string | null;
 }
 
-/** Confirmed workshop chairs for 2027. */
+/** Workshop coordination is pending confirmation for 2027. */
 export const WORKSHOP_CHAIRS: WorkshopChair[] = [
-  { name: 'Guilherme Avelino', affiliation: 'UFPI', email: null },
+  { name: null, affiliation: null, email: null },
 ];

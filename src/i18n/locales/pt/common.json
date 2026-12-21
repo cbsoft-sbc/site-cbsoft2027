@@ -331,11 +331,11 @@
     "roles": {
       "industry": "Trilha da Indústria (SBES)",
       "ctd": "CTD-ES (SBES)",
-      "workshops": "Workshops",
       "artifacts": "Artefatos",
       "proceedings": "Anais (Proceedings)",
       "volunteers": "Voluntários",
       "webChair": "Web Chair",
+      "diversity": "Trilha de Diversidade e Inclusão (DI)",
       "publicity": "Comunicação e Publicidade"
     },
     "tbc": "A definir"
