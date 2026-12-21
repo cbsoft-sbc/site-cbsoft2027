@@ -331,11 +331,11 @@
     "roles": {
       "industry": "Industry Track (SBES)",
       "ctd": "CTD-ES (SBES)",
-      "workshops": "Workshops",
       "artifacts": "Artifacts",
       "proceedings": "Proceedings",
       "volunteers": "Volunteers",
       "webChair": "Web Chair",
+      "diversity": "Diversity and Inclusion Track (DI)",
       "publicity": "Communications and Publicity"
     },
     "tbc": "To be determined"

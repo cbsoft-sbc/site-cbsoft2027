@@ -64,7 +64,9 @@ describe('OrganizationPage', () => {
     const otherChairs = screen.getByRole('region', { name: 'Outras Coordenações' });
     expect(within(otherChairs).getByText('Humberto Torres')).toBeTruthy();
     expect(within(otherChairs).getByText('Marco Tulio')).toBeTruthy();
-    expect(within(otherChairs).getByText('Guilherme Avelino')).toBeTruthy();
+    expect(within(otherChairs).queryByText('Guilherme Avelino')).toBeNull();
+    expect(within(otherChairs).getByText('Fernanda Madeiral')).toBeTruthy();
+    expect(within(otherChairs).getByText('Kiev Gama')).toBeTruthy();
     expect(within(otherChairs).getByText('Rodrigo Brito')).toBeTruthy();
     expect(within(otherChairs).getByText('Diego Augusto')).toBeTruthy();
     expect(within(otherChairs).getByText('Adolfo Neto')).toBeTruthy();

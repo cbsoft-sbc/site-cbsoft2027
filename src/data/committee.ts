@@ -61,7 +61,6 @@ export const SBES_TRACK_CHAIRS = {
 export const EVENT_CHAIRS = {
   industry: [{ name: 'Humberto Torres', affiliation: 'PUC Minas' }],
   ctd: [{ name: 'Marco Tulio', affiliation: 'UFMG' }],
-  workshops: [{ name: 'Guilherme Avelino', affiliation: 'UFPI' }],
   artifacts: [
     { name: 'Ana Vasconcelos', affiliation: 'UFPE' },
     { name: 'Anderson Uchôa', affiliation: 'UFCE' },
@@ -78,6 +77,10 @@ export const EVENT_CHAIRS = {
     { name: 'Soraia Lucia', affiliation: 'PUC Minas' },
   ],
   webChair: [{ name: 'Rodrigo Brito', affiliation: 'Mercado Livre' }],
+  diversity: [
+    { name: 'Fernanda Madeiral', affiliation: 'UFPE' },
+    { name: 'Kiev Gama', affiliation: 'UFPE' },
+  ],
   publicity: [
     { name: 'Diego Augusto', affiliation: 'PUC Minas' },
     { name: 'Adolfo Neto', affiliation: 'UTFPR' },
