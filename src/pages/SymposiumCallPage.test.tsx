@@ -83,7 +83,29 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(container.textContent).toContain('41st Brazilian Symposium on Software Engineering');
-    expect(container.textContent).not.toMatch(/São Paulo|forms\.gle|Monalessa|\bx{3,}\b/i);
+    expect(container.textContent).toContain('September 27-- October 01, 2027');
+    expect(container.textContent).toContain('5 a 14 de junho de 2027');
+    expect(container.textContent).toContain('Engenharia de Software Quântica');
+    expect(screen.getByRole('link', { name: 'JEMS 3' }).getAttribute('href')).toBe(
+      'https://jems3.sbc.org.br/sbes2027',
+    );
+    expect(screen.getByRole('link', { name: 'modelo da conferência' }).getAttribute('href')).toBe(
+      'https://www.overleaf.com/read/cyhpwwkngcwk',
+    );
+    expect(screen.getByRole('link', { name: /formulário de submissão Journal-First/ }).getAttribute('href')).toBe(
+      'https://forms.gle/8Yn6ufRMPY8AjftH6',
+    );
+    expect(container.textContent).not.toMatch(/São Paulo|Monalessa|\bx{3,}\b/i);
+  });
+
+  it('shows the SBES Research Track call in English', async () => {
+    await act(async () => { await i18n.changeLanguage('en'); });
+    const { container } = renderPage('sbes', 'research');
+    expect(screen.getByRole('heading', { level: 2, name: 'Transparency and Scientific Integrity' })).toBeTruthy();
+    expect(container.textContent).toContain('Quantum Software Engineering');
+    expect(container.textContent).toContain('June 5–14, 2027');
+    expect(container.textContent).toContain('IEEE Software (IEEE SOFTWARE)');
+    expect(container.textContent).not.toContain('announced.TWARE)');
   });
 
   it('shows the SBES Education Track call with the shared SBES sections', () => {
@@ -94,6 +116,14 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(container.textContent).toContain('A Trilha de Educação do SBES 2027 adota um processo de revisão duplo-anônimo');
+    expect(container.textContent).toContain('no mínimo, 6 e, no máximo, 10 páginas destinadas ao conteúdo científico');
+    expect(container.textContent).toContain('O artigo completo não deverá exceder 12 páginas.');
+    expect(container.textContent).toContain('4 de maio de 2027');
+    expect(container.textContent).toContain('20 de julho de 2027');
+    expect(screen.getByRole('heading', { level: 2, name: 'Transparência e Integridade Científica' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'sistema JEMS 3' }).getAttribute('href')).toBe(
+      'https://jems3.sbc.org.br/sbes-education2027',
+    );
     expect(container.textContent).not.toMatch(/2026|São Paulo|Awdren|Carla Bezerra/);
   });
 
@@ -103,7 +133,13 @@ describe('SymposiumCallPage', () => {
     for (const section of call.sections) {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
-    expect(container.textContent).toContain('no máximo 6 (seis) páginas');
+    expect(container.textContent).toContain('no máximo, 6 páginas destinadas ao conteúdo científico');
+    expect(container.textContent).toContain('O artigo completo não deverá exceder 8 páginas.');
+    expect(container.textContent).toContain('3 de maio de 2027');
+    expect(container.textContent).toContain('5 de julho de 2027');
+    expect(screen.getByRole('link', { name: 'JEMS 3' }).getAttribute('href')).toBe(
+      'https://jems3.sbc.org.br/sbes-iier2027',
+    );
     expect(container.textContent).not.toMatch(/São Paulo|SBES 2025|Thelma|Cleidson/);
   });
 
@@ -114,6 +150,11 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(screen.getByText('\\documentclass[sigconf]{acmart}')).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 2, name: 'Transparência e Integridade Científica' })).toBeTruthy();
+    expect(container.textContent).toContain('no máximo, 6 (seis) páginas');
+    expect(container.textContent).toContain('O artigo completo não deve exceder 8 páginas.');
+    expect(container.textContent).toContain('3 de maio de 2027');
+    expect(container.textContent).toContain('5 de julho de 2027');
     expect(container.textContent).not.toMatch(/sigconf,anonymous|São Paulo|SBES 2026|Edna/);
   });
 

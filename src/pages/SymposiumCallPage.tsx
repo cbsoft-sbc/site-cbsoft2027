@@ -14,7 +14,7 @@ import { ABOUT_CONGRESS } from '@/data/about';
 import { SYMPOSIA, type SymposiumId } from '@/data/symposia';
 import type { SbesTrackId } from '@/data/sbesTracks';
 import { SBES_TRACK_CALLS, SYMPOSIUM_CALLS, type CallBlock } from '@/data/symposiumCalls';
-import { formatAgendaDate } from '@/data/agenda';
+import { formatAgendaDateRange } from '@/data/agenda';
 
 const INLINE_MARKUP = /\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*/g;
 
@@ -167,7 +167,9 @@ export function SymposiumCallPage({ id, track }: SymposiumCallPageProps) {
                         <span className="wcall-dates__body">
                           <span className="wcall-dates__label">{pick(milestone.label, lang)}</span>
                           <span className="wcall-dates__date">
-                            {milestone.date ? formatAgendaDate(milestone.date, lang) : t('symposiumCallPage.tbd')}
+                            {milestone.date
+                              ? formatAgendaDateRange(milestone.date, milestone.endDate, lang)
+                              : t('symposiumCallPage.tbd')}
                           </span>
                           {milestone.hard && (
                             <span className="scall-hard">{t('symposiumCallPage.hardDeadline')}</span>
