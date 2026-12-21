@@ -150,6 +150,9 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(screen.getByText('\\documentclass[sigconf]{acmart}')).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 2, name: 'Transparência e Integridade Científica' })).toBeTruthy();
+    expect(container.textContent).toContain('no máximo, 6 (seis) páginas');
+    expect(container.textContent).toContain('O artigo completo não deve exceder 8 páginas.');
     expect(container.textContent).toContain('3 de maio de 2027');
     expect(container.textContent).toContain('5 de julho de 2027');
     expect(container.textContent).not.toMatch(/sigconf,anonymous|São Paulo|SBES 2026|Edna/);

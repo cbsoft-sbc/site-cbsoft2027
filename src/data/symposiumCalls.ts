@@ -2111,20 +2111,20 @@ const SBES_TOOLS_CALL: SymposiumCall = {
           kind: 'list',
           items: [
             {
-              pt: 'Os artigos devem ter no máximo 6 (seis) páginas, incluindo figuras (em boa qualidade), tabelas, apêndices e agradecimentos, e até 1 (uma) página adicional para referências. Os artigos podem ser escritos em português ou inglês. Os artigos devem ser submetidos em Adobe Portable Document Format (PDF).',
-              en: 'Papers must have at most 6 (six) pages, including (good-quality) figures, tables, appendices and acknowledgements, plus up to 1 (one) additional page for references. Papers may be written in Portuguese or English and must be submitted in Adobe Portable Document Format (PDF).',
+              pt: 'Os artigos devem ter, no máximo, 6 (seis) páginas, incluindo textos, figuras (em boa qualidade), tabelas e apêndices, sendo permitidas até 2 páginas adicionais destinadas exclusivamente às seções de Disponibilidade de Artefatos, Cuidados Éticos, Declaração de Uso de IA, Agradecimentos e Referências. As quatro primeiras seções adicionais devem aparecer, nesta ordem, imediatamente antes da seção de Referências. O artigo completo não deve exceder 8 páginas.',
+              en: 'Papers must have at most 6 (six) pages, including text, (good-quality) figures, tables, and appendices. Up to 2 additional pages are allowed exclusively for the Artifact Availability, Ethical Considerations, AI Use Statement, Acknowledgments, and References sections. The first four additional sections must appear, in this order, immediately before the References section. The complete paper must not exceed 8 pages.',
             },
             {
               pt: 'Um link para um vídeo de demonstração com alta resolução com áudio descrevendo os passos (os detalhes da funcionalidade da ferramenta devem estar claramente visíveis) DEVE constar no final do resumo do artigo. O vídeo de demonstração deve ter duração de três a cinco minutos e deve mostrar o uso da ferramenta, destacando suas principais contribuições. O vídeo deve também fornecer uma visão geral da ferramenta, seus objetivos e usuários em potencial, além das principais características e resultados.',
               en: 'A link to a high-resolution demonstration video with audio describing the steps (details of the tool\'s functionality must be clearly visible) MUST appear at the end of the paper\'s abstract. The demonstration video must be three to five minutes long and show the tool in use, highlighting its main contributions. The video must also give an overview of the tool, its goals and potential users, as well as its main features and results.',
             },
             {
-              pt: 'O vídeo de demonstração deve ser hospedado em um local com armazenamento permanente (repositórios digitais preservados, como zenodo.org, figshare.com, www.softwareheritage.org, osf.io). Encoraja-se também hospedar uma versão do vídeo em plataformas de streaming (por exemplo, YouTube, Vimeo) para facilitar a visualização dos revisores e do público em geral.',
-              en: 'The demonstration video must be hosted with permanent storage (preserved digital repositories such as zenodo.org, figshare.com, www.softwareheritage.org, osf.io). Hosting a copy on streaming platforms (e.g. YouTube, Vimeo) is also encouraged, to make viewing easier for reviewers and the public.',
+              pt: 'O vídeo de demonstração deve ser hospedado em um local com armazenamento permanente (repositórios digitais preservados, como [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Encoraja-se também hospedar uma versão do vídeo em plataformas de streaming (por exemplo, YouTube, Vimeo) para facilitar a visualização dos revisores e do público em geral.',
+              en: 'The demonstration video must be hosted with permanent storage (preserved digital repositories such as [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/), [osf.io](https://osf.io/)). Hosting a copy on streaming platforms (e.g. YouTube, Vimeo) is also encouraged, to make viewing easier for reviewers and the public.',
             },
             {
-              pt: 'Os autores são fortemente incentivados a tornar o código e os conjuntos de dados de suas ferramentas acadêmicas de código aberto e fornecer um URL para eles com a submissão. Mais uma vez, deve-se dar preferência ao uso de repositórios digitais preservados (por exemplo, zenodo.org, figshare.com, www.softwareheritage.org). Para o caso de ferramentas internas, autores são aconselhados a proverem uma explicação clara das razões para manter a ferramenta proprietária ao invés de open source.',
-              en: 'Authors are strongly encouraged to open-source the code and datasets of their academic tools and provide a URL for them with the submission. Again, preserved digital repositories (e.g. zenodo.org, figshare.com, www.softwareheritage.org) are preferred. For in-house tools, authors are advised to clearly explain why the tool is kept proprietary rather than open source.',
+              pt: 'Os autores são fortemente incentivados a tornar o código e os conjuntos de dados de suas ferramentas acadêmicas de código aberto e a fornecer um URL para eles na submissão. Mais uma vez, deve-se dar preferência ao uso de repositórios digitais preservados (por exemplo, [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/)). No caso de ferramentas internas, os autores são aconselhados a explicar claramente por que manter a ferramenta proprietária em vez de open source.',
+              en: 'Authors are strongly encouraged to open-source the code and datasets of their academic tools and provide a URL for them with the submission. Again, preserved digital repositories (e.g. [zenodo.org](https://zenodo.org/), [figshare.com](https://figshare.com/), [www.softwareheritage.org](https://www.softwareheritage.org/)) are preferred. For in-house tools, authors are advised to clearly explain why the tool is kept proprietary rather than open source.',
             },
             {
               pt: 'A demonstração deve apresentar a ferramenta com áudio no mesmo idioma em que o artigo foi escrito.',
@@ -2149,8 +2149,23 @@ const SBES_TOOLS_CALL: SymposiumCall = {
         },
       ],
     },
-    ethicsSection,
-    SBES_AI_POLICY,
+    SBES_AI_STATEMENT_2027,
+    {
+      title: {
+        pt: 'Transparência e Integridade Científica',
+        en: 'Transparency and Scientific Integrity',
+      },
+      blocks: [
+        SBES_TRANSPARENCY_2027.blocks[0],
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os artigos também devem conter uma seção não numerada intitulada "Agradecimentos (Acknowledgments)". Esta seção destina-se ao reconhecimento de contribuições, apoios institucionais e financiamentos recebidos para a realização da pesquisa. Se não houver agradecimentos a serem registrados, essa condição deverá ser explicitamente informada.',
+            en: 'Papers must also include an unnumbered section entitled "Acknowledgments." This section is intended to recognize contributions, institutional support, and funding received for conducting the research. If there are no acknowledgments to report, this must be explicitly stated.',
+          },
+        },
+      ],
+    },
     {
       title: { pt: 'Critérios de Avaliação', en: 'Evaluation Criteria' },
       blocks: [
@@ -2172,8 +2187,8 @@ const SBES_TOOLS_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'Artigos fora do escopo da Trilha de Ferramentas do SBES 2027 ou que não estiverem em conformidade com o formato exigido e demais regras serão desclassificados e rejeitados sem passar pelo processo de revisão.',
-            en: 'Papers outside the scope of the SBES 2027 Tools Track, or that do not comply with the required format and other rules, will be disqualified and rejected without review.',
+            pt: 'Artigos fora do escopo da Trilha de Ferramentas do SBES 2027, ou que não estiverem em conformidade com as instruções de preparação, formatação e submissão estabelecidas nesta chamada de trabalhos podem ser desclassificados e rejeitados sem passar pelo processo de revisão. Isso inclui a estrutura de seções obrigatórias do artigo. Conforme descrito nesta chamada, a edição SBES 2027 solicita a inclusão de novas seções, além das existentes nas edições anteriores: Disponibilidade de Artefatos, Cuidados Éticos e Declaração de Uso de IA.',
+            en: 'Papers outside the scope of the SBES 2027 Tools Track, or that do not comply with the preparation, formatting, and submission instructions established in this Call for Papers, may be desk-rejected without undergoing the review process. This includes the required paper section structure. As described in this call, the SBES 2027 edition requires the inclusion of new sections in addition to those from previous editions: Artifact Availability, Ethical Considerations, and AI Use Statement.',
           },
         },
         ...sbesDisqualification(SBES_TOOLS).blocks.slice(1),
@@ -2185,8 +2200,8 @@ const SBES_TOOLS_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'A publicação do trabalho implica em pelo menos um autor se inscrever (de acordo com as regras de inscrição estabelecidas pela organização local do evento) e participar PRESENCIALMENTE do SBES 2027 em Belo Horizonte para apresentar o artigo e a ferramenta. A apresentação do artigo e a demonstração da ferramenta são obrigatórias para todas as ferramentas aceitas. Demonstrações de ferramentas devem ser PRESENCIALMENTE e os vídeos de demonstração enviados NÃO devem ser usados. O formato e o horário das apresentações serão anunciados posteriormente. Os artigos aceitos que não forem apresentados não serão incluídos nos anais do SBES 2027.',
-            en: 'Publication requires at least one author to register (under the registration rules set by the local organizers) and attend SBES 2027 IN PERSON in Belo Horizonte to present the paper and the tool. Presenting the paper and demonstrating the tool are mandatory for all accepted tools. Tool demonstrations must be IN PERSON, and the submitted demonstration videos must NOT be used. The format and schedule of the presentations will be announced later. Accepted papers that are not presented will not be included in the SBES 2027 proceedings.',
+            pt: 'A publicação do trabalho implica que pelo menos um autor se inscreva (de acordo com as regras de inscrição estabelecidas pela organização local do evento) e participe PRESENCIALMENTE do SBES 2027, em Belo Horizonte, para apresentar o artigo e a ferramenta. A apresentação do artigo e a demonstração da ferramenta são obrigatórias para todas as ferramentas aceitas. As demonstrações de ferramentas devem ser PRESENCIAIS, e os vídeos de demonstração enviados NÃO podem substituir a apresentação do artigo. O formato e o horário das apresentações serão anunciados posteriormente. Artigos aceitos que não forem apresentados não serão incluídos nos anais do SBES 2027.',
+            en: 'Publication requires at least one author to register (under the registration rules set by the local organizers) and attend SBES 2027 IN PERSON in Belo Horizonte to present the paper and the tool. Presenting the paper and demonstrating the tool are mandatory for all accepted tools. Tool demonstrations must be IN PERSON, and the submitted demonstration videos CANNOT replace the paper presentation. The format and schedule of the presentations will be announced later. Accepted papers that are not presented will not be included in the SBES 2027 proceedings.',
           },
         },
       ],
@@ -2207,7 +2222,7 @@ const SBES_TOOLS_CALL: SymposiumCall = {
   ],
   milestones: [
     { label: { pt: 'Registro do artigo (submissão do resumo)', en: 'Paper registration (abstract submission)' }, date: '2027-05-03', hard: true },
-    { label: { pt: 'Submissão de artigo e vídeo', en: 'Paper and video submission' }, date: '2027-05-10', hard: true },
+    { label: { pt: 'Submissão de artigo completo e vídeo', en: 'Full paper and video submission' }, date: '2027-05-10', hard: true },
     { label: { pt: 'Envio de notificação aos autores', en: 'Author notification' }, date: '2027-06-21' },
     { label: { pt: 'Submissão da versão final', en: 'Camera-ready submission' }, date: '2027-07-05' },
   ],
