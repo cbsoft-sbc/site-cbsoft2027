@@ -3,7 +3,6 @@ import './Committee.css';
 import { useId } from 'react';
 import { useTranslation } from 'react-i18next';
 import { PersonIcon } from '@/components/ui/CallIcons';
-import { Reveal } from '@/components/ui/Reveal';
 import {
   EVENT_CHAIRS,
   GENERAL_ORGANIZATION,
@@ -12,10 +11,11 @@ import {
   type CommitteePerson,
 } from '@/data/committee';
 
-function PortraitGroup({ title, people, heading: Heading = 'h2' }: {
+function PortraitGroup({ title, people, heading: Heading = 'h2', eager = false }: {
   title: string;
   people: readonly CommitteePerson[];
   heading?: 'h2' | 'h3';
+  eager?: boolean;
 }) {
   const headingId = useId();
 
@@ -31,7 +31,7 @@ function PortraitGroup({ title, people, heading: Heading = 'h2' }: {
                 src={`${import.meta.env.BASE_URL}images/organization/${photo}`}
                 width={460}
                 height={460}
-                loading="lazy"
+                loading={eager ? 'eager' : 'lazy'}
                 decoding="async"
                 alt=""
               />
@@ -55,10 +55,10 @@ export function Committee() {
   const eventChairsHeadingId = useId();
 
   return (
-    <Reveal id="comite" className="committee-section">
+    <section id="comite" className="committee-section">
       <div className="container-xl">
         <div className="committee-portraits__groups">
-          <PortraitGroup title={t('committee.generalOrganization')} people={GENERAL_ORGANIZATION} />
+          <PortraitGroup title={t('committee.generalOrganization')} people={GENERAL_ORGANIZATION} eager />
           <PortraitGroup title={t('committee.website')} people={WEBSITE_TEAM} />
           <section className="committee-portraits" aria-labelledby={trackChairsHeadingId}>
             <h2 id={trackChairsHeadingId} className="committee-portraits__title">
@@ -92,6 +92,6 @@ export function Committee() {
           </section>
         </div>
       </div>
-    </Reveal>
+    </section>
   );
 }

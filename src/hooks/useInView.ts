@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from 'react';
  * viewport at least once (it stays true afterwards).
  */
 export function useInView<T extends Element = HTMLElement>(
-  options: IntersectionObserverInit = { threshold: 0.12 },
+  options: IntersectionObserverInit = { threshold: 0.01 },
 ): { ref: React.RefObject<T>; inView: boolean } {
   const ref = useRef<T>(null);
   const [inView, setInView] = useState(false);
