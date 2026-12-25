@@ -640,8 +640,53 @@ const SBLP_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'Todas as submissões devem estar em formato **PDF**, de acordo com o modelo da conferência, e ser realizadas por meio do **JEMS** (Sistema de Gestão de Submissões da SBC; link a ser divulgado).',
-            en: 'All submissions must be in **PDF** format, follow the conference template, and be made through **JEMS** (the SBC submission management system; link to be announced).',
+            pt: 'Os artigos devem ser submetidos no formato Adobe Portable Document Format (PDF) e seguir estritamente o [modelo da conferência](https://www.overleaf.com/read/cyhpwwkngcwk). É importante salientar que, embora esse modelo seja uma adaptação do formato adotado pela ACM para conferências, o modelo original (ACM_SigConf) não deve ser utilizado. Esse mesmo modelo adaptado será utilizado em todos os simpósios e workshops integrantes do CBSoft 2027.',
+            en: 'Papers must be submitted in Adobe Portable Document Format (PDF) and must strictly follow the [conference template](https://www.overleaf.com/read/cyhpwwkngcwk). Please note that, although this template is an adaptation of the ACM conference format, the original ACM template (ACM_SigConf) must not be used. This same adapted template will be used by all symposia and workshops that are part of CBSoft 2027.',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Para garantir a dupla anonimização no processo de submissão inicial e de revisão, os autores deverão adicionar a opção anonymous ao preâmbulo do documento:',
+            en: 'To ensure double anonymization during the initial submission and review process, authors must add the anonymous option to the document preamble:',
+          },
+        },
+        { kind: 'code', code: '\\documentclass[sigconf,anonymous]{acmart}' },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Autores deverão utilizar o seguinte comando contendo as informações do evento:',
+            en: 'Authors must use the following command containing the event information:',
+          },
+        },
+        {
+          kind: 'code',
+          code: '\\acmConference[SBLP 2027]{31st Brazilian Symposium on Programming Languages}{September 27-- October 01, 2027}{Belo Horizonte, MG, Brazil}',
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'Orienta-se que todos os autores atentem ao checklist disponibilizado no final do arquivo samples/cbsoft-acm-like.tex para se certificarem de que os artigos estejam em conformidade com o modelo e as instruções fornecidas.',
+            en: 'All authors are advised to consult the checklist provided at the end of the samples/cbsoft-acm-like.tex file to ensure that their papers comply with the template and the instructions provided.',
+          },
+        },
+      ],
+    },
+    {
+      title: { pt: 'Submissão via JEMS3', en: 'Submission via JEMS3' },
+      blocks: [
+        {
+          kind: 'p',
+          text: {
+            pt: 'Os artigos devem ser registrados e submetidos no sistema [JEMS3](https://jems3.sbc.org.br/sblp2027).',
+            en: 'Papers must be registered and submitted through the [JEMS3 system](https://jems3.sbc.org.br/sblp2027).',
+          },
+        },
+        {
+          kind: 'p',
+          text: {
+            pt: 'A publicação de artigos aceitos requer a inscrição de pelo menos um de seus autores no CBSoft 2027 (segundo as regras de inscrição estabelecidas pela organização local do evento), bem como a apresentação do artigo presencialmente durante o SBLP 2027.',
+            en: 'Publication of accepted papers requires at least one author to register for CBSoft 2027 (according to the registration rules established by the local event organizers) and to present the paper in person during SBLP 2027.',
           },
         },
       ],
@@ -766,8 +811,8 @@ const SBLP_CALL: SymposiumCall = {
         {
           kind: 'p',
           text: {
-            pt: 'O e-mail de contato para dúvidas sobre submissões ou sobre a organização do SBLP 2027 está a definir.',
-            en: 'The contact email for questions about submissions or the organization of SBLP 2027 is to be determined.',
+            pt: 'Dúvidas sobre submissões ou sobre a organização do SBLP 2027 devem ser encaminhadas para [fernando@dcc.ufmg.br](mailto:fernando@dcc.ufmg.br).',
+            en: 'Questions about submissions or the organization of SBLP 2027 should be sent to [fernando@dcc.ufmg.br](mailto:fernando@dcc.ufmg.br).',
           },
         },
       ],

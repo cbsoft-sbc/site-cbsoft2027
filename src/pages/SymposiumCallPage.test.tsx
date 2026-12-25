@@ -72,6 +72,17 @@ describe('SymposiumCallPage', () => {
       expect(screen.getByRole('heading', { level: 2, name: section.title.pt })).toBeTruthy();
     }
     expect(screen.getByText(call.datesNote!.pt)).toBeTruthy();
+    expect(screen.getByRole('heading', { level: 2, name: 'Submissão via JEMS3' })).toBeTruthy();
+    expect(screen.getByRole('link', { name: 'modelo da conferência' }).getAttribute('href')).toBe(
+      'https://www.overleaf.com/read/cyhpwwkngcwk',
+    );
+    expect(screen.getByRole('link', { name: 'JEMS3' }).getAttribute('href')).toBe(
+      'https://jems3.sbc.org.br/sblp2027',
+    );
+    expect(screen.getByRole('link', { name: 'fernando@dcc.ufmg.br' }).getAttribute('href')).toBe(
+      'mailto:fernando@dcc.ufmg.br',
+    );
+    expect(container.textContent).toContain('31st Brazilian Symposium on Programming Languages');
     expect(container.textContent).not.toMatch(/2026|afsilva/);
   });
 
